@@ -1310,3 +1310,19 @@ if(hot?.ready)hot.ready(d=>{boot(d);city()});else{boot(hot?.data);city()}
 }
 
 var vferdig=1;
+
+// ---- pubGO som app på hjemskjermen
+{const $=i=>document.getElementById(i),ls=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua)||/Mac/.test(ua)&&navigator.maxTouchPoints>1,and=/Android/.test(ua),erApp=()=>matchMedia("(display-mode:standalone)").matches||navigator.standalone===true;
+const ad=$("appd"),AK="neste-runde-app";let spor=null;
+const vis=()=>{const inne=erApp();$("appf").hidden=inne;$("appk").hidden=inne||!!ls(AK,0)||!(ios||and||spor)};
+const steg=()=>{const l=ios?["Trykk på Del-knappen, firkanten med pil opp. Ser du den ikke, trykk på de tre prikkene først.","Bla ned og velg «Legg til på Hjem-skjerm».","Trykk «Legg til». Nå ligger pubGO sammen med de andre appene dine."]:and?["Trykk på de tre prikkene øverst i nettleseren.","Velg «Installer app» eller «Legg til på startsiden».","Bekreft. Nå ligger pubGO sammen med de andre appene dine."]:["Åpne denne siden på mobilen.","Trykk på «Få pubGO som app» nederst på siden.","Følg stegene du får der."];
+$("apps").innerHTML=l.map(x=>`<li>${x}</li>`).join("");$("apps").hidden=!!spor;$("appi").hidden=!spor;$("appn").hidden=!ios;$("appb").hidden=!(ios||and)||!!spor};
+const aapne=()=>{$("appo").textContent="";steg();ad.showModal();$("appx").focus()};
+$("appf").onclick=aapne;$("appv").onclick=aapne;$("appl").onclick=()=>{put(AK,1);vis();document.querySelector("#mere a")?.focus({preventScroll:true})};
+$("appx").onclick=()=>ad.close();ad.addEventListener("click",e=>{if(e.target===ad)ad.close()});
+$("appi").onclick=async()=>{const x=spor;if(!x)return;spor=null;x.prompt();const r=await x.userChoice.catch(()=>null);if(r?.outcome==="accepted")ad.close();else{steg();$("appo").textContent="Appen ble ikke lagt til. Du kan prøve igjen når du vil."}vis()};
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();spor=e;vis();if(ad.open)steg()});addEventListener("appinstalled",()=>{spor=null;put(AK,1);vis()});vis();
+if("serviceWorker"in navigator&&isSecureContext)addEventListener("load",()=>setTimeout(()=>navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).then(()=>navigator.serviceWorker.ready).then(r=>setTimeout(()=>r.active?.postMessage(performance.getEntriesByType("resource").map(x=>x.name).filter(x=>x.startsWith(location.origin))),4000)).catch(()=>{}),1500));
+// En app kan stå åpen i dagevis. Hent siste versjon når den tas fram igjen etter noen timer.
+if(erApp()){navigator.storage?.persist?.().catch(()=>{});let t=0;document.addEventListener("visibilitychange",()=>{if(document.hidden)t=Date.now();else if(t&&Date.now()-t>108e5&&navigator.onLine&&!document.querySelector("dialog[open]"))location.reload()})}}
