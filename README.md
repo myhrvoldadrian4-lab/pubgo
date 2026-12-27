@@ -4,6 +4,8 @@ Barguide med 3D-kart over Oslo, Bergen, Trondheim, Stavanger, Stockholm, Götebo
 
 Dette er en vanlig nettside uten byggetrinn. `index.html` er forsiden.
 
+Nettsiden: https://pubgo759.github.io/pubgo/
+
 ## Kilder og lisenser
 
 - Kartdata: © OpenStreetMap-bidragsytere (ODbL) og Overture Maps Foundation.
