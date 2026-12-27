@@ -114,7 +114,19 @@ window.BARS=[
 ["st-slakthuset","Slakthuset","Slakthusområdet","Slakthusgatan 6","Nattklubb","Nattklubb i et gammelt slakteri, mest elektronisk musikk.","Dans Livlig",18.07947,59.29169],
 ["st-tradgarden","Trädgården og Under Bron","Södermalm","Hammarby Slussväg 2","Nattklubb","Utendørs sommerklubb under Skanstullsbron, og klubb inne om vinteren.","Ute Dans Livlig",18.07807,59.3045],
 ["st-paradiso","Paradiso","Södermalm","Timmermansgatan 24","Cocktail","Cocktailbar på Södermalm fra folkene bak Tjoget.","Livlig",18.06028,59.3175],
-["st-flyinghorse","The Flying Horse","Vasastan","Odengatan 44","Øl","Pub i Odengatan som viser kamper.","Sport Livlig",18.05694,59.34459]];
+["st-flyinghorse","The Flying Horse","Vasastan","Odengatan 44","Øl","Pub i Odengatan som viser kamper.","Sport Livlig",18.05694,59.34459],
+["st-hollybush","Holly Bush","Södermalm","Götgatan 82","Øl","Pub og restaurant på Götgatan.","Livlig",18.07446,59.31147],
+["st-movitz","Movitz","Gamla stan","Tyska Brinken 34","Øl","Pub og restaurant i Gamla stan, åpen til 03 i helgene.","Livlig",18.06976,59.32344],
+["st-kaptenjack","Kapten Jack","Norrmalm","Malmskillnadsgatan 40","Øl","Pub med sport på skjermene midt i City.","Sport Livlig",18.06636,59.33383],
+["st-hirschen","Hirschenkeller","Södermalm","Götgatan 46","Øl","Tyskinspirert pub og restaurant på Götgatsbacken.","Livlig",18.07232,59.3159],
+["st-lionbar","Lion Bar","Vasastan","Sveavägen 74","Øl","Bar med stort ølutvalg, åpen til 03 hver dag.","Livlig",18.05978,59.33986],
+["st-scotsman","Flying Scotsman Inn","Kungsholmen","Fleminggatan 28","Øl","Pub i to etasjer på Kungsholmen.","Rolig",18.03732,59.33394],
+["st-bodega","Hornstulls Bodega","Hornstull","Hornsbruksgatan 24","Vin","Vinbar ved Hornstull, åpen til 03 fredag og lørdag.","Livlig",18.03448,59.31615],
+["st-bigben","Big Ben Pub","Södermalm","Folkungagatan 97","Øl","Pub på Folkungagatan.","Livlig",18.08334,59.31555],
+["st-dickens","Charles Dickens","Södermalm","Folkungagatan 55","Øl","Pub nær Medborgarplatsen, åpen til 03 hver dag.","Livlig",18.07553,59.31456],
+["st-mollymalone","Molly Malone’s","Vasastan","Odengatan 83","Øl","Irsk pub ved Odenplan.","Livlig",18.04789,59.34196],
+["st-hells","Hell’s Kitchen","Östermalm","Sturegatan 4","Nattklubb","Nattklubb under Sturecompagniet på Stureplan.","Dans Livlig",18.07338,59.3365],
+["st-blackbrown","Black & Brown Inn","Södermalm","Hornsgatan 50B","Øl","Pub på Hornsgatan, ved Mariatorget.","Rolig",18.06316,59.31908]];
 window.HISTORY={
 "st-freden":["Den Gyldene Freden åpnet i 1722. Kunstneren Anders Zorn kjøpte huset rundt 1919, og det gikk videre til Svenska Akademien, som deler ut Nobelprisen i litteratur.","Wikipedia","https://en.wikipedia.org/wiki/Den_gyldene_freden"],
 "st-zumfranz":["Åpnet i 1889 og er en av Stockholms eldste restauranter. Den har ligget på Skeppsbron siden 1910.","Visit Stockholm","https://www.visitstockholm.com/o/zum-franziskaner/"],
@@ -139,7 +151,18 @@ window.WEB={
 "st-bishopb":"https://www.bishopsarms.com/",
 "st-bishopgs":"https://www.bishopsarms.com/",
 "st-kabinett":"https://barkabinett.se/",
-"st-flyinghorse":"https://flyinghorse.se/kontakt"};
+"st-flyinghorse":"https://flyinghorse.se/kontakt",
+"st-hollybush":"https://www.hollybush.se/",
+"st-movitz":"https://www.movitz.com/",
+"st-kaptenjack":"https://kaptenjack.se/",
+"st-hirschen":"https://www.hirschenkeller.se/",
+"st-lionbar":"https://lionbar.se/restauranger/lion-bar-sveavagen/",
+"st-scotsman":"https://www.yelp.com/biz/flying-scotsman-stockholm-2",
+"st-bodega":"https://www.krogguiden.se/restauranger/view/hornstulls-bodega",
+"st-bigben":"https://bigben.nu/sv",
+"st-dickens":"https://charlesdickens.nu/charles-dickens-sodermalm/",
+"st-mollymalone":"https://www.lunch-guiden.se/restaurang/dagens-lunch-stockholm-odenplan/molly-malone-s",
+"st-blackbrown":"https://oppettider.net/spots/black-brown-inn-stockholm-hornsgatan-b9045a3c2e"};
 window.PHOTOS={
 };
 window.YEAR={
@@ -171,7 +194,11 @@ window.WARN={
 "st-debaser":"Aldersgrense og åpningstid følger arrangementet.",
 "st-tradgarden":"Trädgården er åpen bare om sommeren. Sjekk programmet for Under Bron resten av året.",
 "st-fallan":"Åpent når det er arrangement. Sjekk programmet.",
-"st-gemma":"A Bar Called Gemma stengte i mars 2026. Bar Kabinett har overtatt lokalene."};
+"st-gemma":"A Bar Called Gemma stengte i mars 2026. Bar Kabinett har overtatt lokalene.",
+"st-mollymalone":"Kildene er uenige om åpningstidene. Sjekk med baren før du drar.",
+"st-blackbrown":"Kildene er uenige om åpningstidene. Sjekk med baren før du drar.",
+"st-bodega":"Kildene er uenige om åpningstidene. Sjekk med baren før du drar.",
+"st-hells":"Kildene er uenige om dager og aldersgrense. Mange oppgir 23 år i helgene, så sjekk før du drar."};
 window.HOURS={
 "st-freden":[[[720,1380],[720,1380],[720,1380],[720,1380],[720,60],[720,60],"-"],"https://www.novacircle.com/spots/se/stockholm/den-gyldene-freden-a4c1ff",""],
 "st-zumfranz":[[[960,1380],[960,0],[960,0],[960,0],[900,0],[900,0],[900,1380]],"https://www.novacircle.com/spots/se/stockholm/zum-franziskaner-34dcde",""],
@@ -219,7 +246,16 @@ window.HOURS={
 "st-bareuropa":[["-",[960,1380],[960,1380],[960,1380],[960,60],[840,60],"-"],"https://www.timeout.com/stockholm/bars/best-bars-in-stockholm",""],
 "st-kabinett":[["-",[960,30],[960,30],[960,30],[960,30],[960,30],"-"],"https://barkabinett.se/",""],
 "st-slakthuset":[["-","-","-","-",[1320,180],[1320,180],"-"],"https://www.visitstockholm.com/eat-drink/nightlife/clubbing-in-stockholm-a-primer/",""],
-"st-flyinghorse":[[[660,60],[660,60],[660,60],[660,60],[660,180],[660,180],[660,60]],"https://flyinghorse.se/kontakt",""]};
+"st-flyinghorse":[[[660,60],[660,60],[660,60],[660,60],[660,180],[660,180],[660,60]],"https://flyinghorse.se/kontakt",""],
+"st-hollybush":[[[660,60],[660,60],[660,60],[660,60],[660,60],[720,60],[720,60]],"https://www.hollybush.se/",""],
+"st-movitz":[[[960,1380],[960,60],[960,60],[960,60],[960,180],[900,180],[960,1380]],"https://www.movitz.com/",""],
+"st-kaptenjack":[[[675,1395],[675,1395],[675,75],[675,75],[675,75],[735,75],[735,15]],"https://kaptenjack.se/",""],
+"st-hirschen":[[[660,60],[660,60],[660,60],[660,60],[660,60],[660,60],[660,60]],"https://www.hirschenkeller.se/",""],
+"st-lionbar":[[[780,180],[780,180],[780,180],[780,180],[780,180],[780,180],[780,180]],"https://lionbar.se/restauranger/lion-bar-sveavagen/",""],
+"st-scotsman":[[[900,1320],[900,1440],[900,1440],[900,1440],[900,60],[780,60],[780,1260]],"https://www.yelp.com/biz/flying-scotsman-stockholm-2",""],
+"st-bodega":[[[1020,1380],[1020,1380],[1020,1380],[1020,1380],[960,180],[1020,180],[1020,1380]],"https://www.krogguiden.se/restauranger/view/hornstulls-bodega",""],
+"st-bigben":[[[660,1440],[660,60],[660,60],[660,60],[660,180],[720,180],[720,1440]],"https://bigben.nu/sv",""],
+"st-dickens":[[[900,180],[900,180],[900,180],[900,180],[780,180],[780,180],[780,180]],"https://charlesdickens.nu/charles-dickens-sodermalm/",""]};
 window.SEEN={
 "st-freden":"https://www.novacircle.com/spots/se/stockholm/den-gyldene-freden-a4c1ff",
 "st-zumfranz":"https://www.novacircle.com/spots/se/stockholm/zum-franziskaner-34dcde",
@@ -317,7 +353,19 @@ window.SEEN={
 "st-slakthuset":"https://www.visitstockholm.com/eat-drink/nightlife/clubbing-in-stockholm-a-primer/",
 "st-tradgarden":"https://www.visitstockholm.com/eat-drink/nightlife/clubbing-in-stockholm-a-primer/",
 "st-paradiso":"https://thatsup.co.uk/stockholm/bar/paradiso",
-"st-flyinghorse":"https://flyinghorse.se/kontakt"};
+"st-flyinghorse":"https://flyinghorse.se/kontakt",
+"st-hollybush":"https://www.hollybush.se/",
+"st-movitz":"https://www.movitz.com/",
+"st-kaptenjack":"https://kaptenjack.se/",
+"st-hirschen":"https://www.hirschenkeller.se/",
+"st-lionbar":"https://lionbar.se/restauranger/lion-bar-sveavagen/",
+"st-scotsman":"https://www.yelp.com/biz/flying-scotsman-stockholm-2",
+"st-bodega":"https://www.krogguiden.se/restauranger/view/hornstulls-bodega",
+"st-bigben":"https://bigben.nu/sv",
+"st-dickens":"https://charlesdickens.nu/charles-dickens-sodermalm/",
+"st-mollymalone":"https://www.lunch-guiden.se/restaurang/dagens-lunch-stockholm-odenplan/molly-malone-s",
+"st-hells":"https://www.visitstockholm.com/o/hells-kitchen/",
+"st-blackbrown":"https://oppettider.net/spots/black-brown-inn-stockholm-hornsgatan-b9045a3c2e"};
 window.LISTED={
 };
 window.SHUT={
@@ -442,7 +490,19 @@ window.STEMNING={
 "st-slakthuset":"~Rått, mørkt og høyt. Ta på gode sko.",
 "st-tradgarden":"~Dansegulv under en bro. Det høres rart ut til du er der.",
 "st-paradiso":"~Farger, drinker og feriehumør midt i uka.",
-"st-flyinghorse":"~Kamp på skjermen og noen å juble med."};
+"st-flyinghorse":"~Kamp på skjermen og noen å juble med.",
+"st-hollybush":"~Et trygt valg når ingen klarer å bestemme seg.",
+"st-movitz":"~Trange gater ute, varm pub inne.",
+"st-kaptenjack":"~Lunsj som blir til kamp, kamp som blir til kveld.",
+"st-hirschen":"~Stort glass, pølse på tallerkenen og høy stemning.",
+"st-lionbar":"~Når de andre stenger, er det fortsatt folk her.",
+"st-scotsman":"~Finn en bås og bli der.",
+"st-bodega":"~Starter som vinbar og slutter som fest.",
+"st-bigben":"~Kvartalets stue, bare med flere kraner.",
+"st-dickens":"~Kvelden her får gjerne et kapittel til.",
+"st-mollymalone":"~Mørkt tre, mørkt øl og lyst humør.",
+"st-hells":"~Ned trappa, inn i mørket og ut når det er lyst.",
+"st-blackbrown":"~En pub av den gode, gamle sorten."};
 window.EVENTS=[
 ["2026-12-31","","st-debaser","Nyår med Nostalgiklubben","https://debaser.se/events/nyar-med-nostalgiklubben"],
 ["2027-01-05","","st-fasching","Trettondagsbluesen, utsolgt","https://www.fasching.se/"],
@@ -510,3 +570,5 @@ window.QUIZ=[
 {"d":6,"t":"17.30","s":"Pubquiz","k":"allmenn","u":"https://www.visitstockholm.com/eat-drink/nightlife/quiz-night-in-stockholm/","n":"Glada Stinsen","a":"Rosenlundsgatan 23"},
 {"d":6,"t":"18.00","s":"Pubquiz","k":"allmenn","u":"https://www.visitstockholm.com/eat-drink/nightlife/quiz-night-in-stockholm/","id":"st-bagpipers","m":"Bare i oddetallsuker."}];
 window.NY27=1;
+// Ekstra bilder per bar
+window.ROM={"st-hornhuset":"drink","st-berns":"drink","st-olhyttan":"rolig","st-churchill":"drink","st-schmaltz":"drink","st-bareuropa":"drink","st-fallan":"drink","st-blackbrown":"drink"};

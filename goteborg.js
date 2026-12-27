@@ -120,7 +120,16 @@ window.BARS=[
 ["go-bohemia","Bohemia","Järntorget","Skeppsbron 4","Musikk","Jazzklubb ved elva, åpnet i februar 2026.","Jazz Musikk",11.95542,57.70416],
 ["go-taket","TaKeT","Centrum","Skeppsbroplatsen 1","Cocktail","Takbar i sjuende etasje på Comfort Hotel.","Utsikt Ute",11.95883,57.70591],
 ["go-stigbergetsbar","Stigbergets Bar","Järntorget","Järntorgsgatan 2","Øl","Baren til Stigbergets Bryggeri, åpnet i november 2026.","Livlig",11.95475,57.70144],
-["go-milou","Milou","Avenyn og Vasastan","Kungsportsavenyen 8","Nattklubb","Middag og cocktailklubb under Cheri-Lee, åpnet i desember 2026.","Dans Fint",11.97403,57.70154]];
+["go-milou","Milou","Avenyn og Vasastan","Kungsportsavenyen 8","Nattklubb","Middag og cocktailklubb under Cheri-Lee, åpnet i desember 2026.","Dans Fint",11.97403,57.70154],
+["go-cheers","Cheers Pub","Avenyn og Vasastan","Viktoriagatan 10","Øl","Pub og sportsbar i Vasastan.","Sport Livlig",11.96539,57.69869],
+["go-frankes","Frankes Pub","Centrum","Alströmergatan 3B","Øl","Pub og sportsbar nær Gamla Ullevi.","Sport Livlig",11.98835,57.71095],
+["go-portarthur","Port Arthur","Hisingen","Gamla Ceresgatan 3","Øl","Pub og bryggeri på Hisingen, rett over elva.","Rolig",11.93037,57.70762],
+["go-skal","Skål Pub","Avenyn og Vasastan","Storgatan 16","Øl","Kjellerpub på Storgatan.","Livlig",11.96846,57.69991],
+["go-kellys","Kellys Bar & Matsal","Långgatorna","Andra Långgatan 28","Øl","Bar og matsal på Andra Långgatan.","Livlig",11.94587,57.6988],
+["go-blindmango","Blind Mango","Linné","Nordenskiöldsgatan 3","Cocktail","Bar med asiatisk mat i Linné. Stengt på mandager.","Rolig",11.95513,57.69267],
+["go-kalleglader","Kalle Glader","Centrum","Friggagatan 14B","Øl","Pub og restaurant på Norra Gårda, med brunsj i helgene.","Livlig",11.98837,57.71161],
+["go-stable","John Scott’s Stable","Centrum","Kyrkogatan 33","Øl","Gastropub fra John Scott’s på Kyrkogatan.","Rolig",11.97,57.70554],
+["go-shotluckan","Shotluckan","Avenyn og Vasastan","Viktoriagatan 3","Cocktail","Bar med shots i alle farger, åpen fredag og lørdag.","Livlig",11.96486,57.69907]];
 window.HISTORY={
 "go-olhallen":["Ølhallen åpnet i 1900 og er den eldste i Göteborg. Landshøvding Kjell A. Mattsson ga den tillatelse til å servere øl uten å servere mat.","goteborg.com","https://www.goteborg.com/platser/olhallen-7an"],
 "go-pustervik":["Huset har røtter til 1920-tallet, da det var kino her, blant annet Rialto og Prisma. Siden 1990-tallet har det vært scene.","goteborg.com","https://www.goteborg.com/platser/pustervik"],
@@ -144,7 +153,15 @@ window.WEB={
 "go-bivac":"https://bivac.se/",
 "go-bishopgo":"https://www.bishopsarms.com/",
 "go-bishopjt":"https://www.bishopsarms.com/",
-"go-stigbergetsbar":"https://stigbergetsbryggeri.se/bar/"};
+"go-stigbergetsbar":"https://stigbergetsbryggeri.se/bar/",
+"go-cheers":"https://www.yelp.se/biz/cheers-pub-g%C3%B6teborg",
+"go-frankes":"https://frankes.pub/",
+"go-portarthur":"https://www.restrate.se/restaurant/port-arthur-goteborg",
+"go-kellys":"https://www.restrate.se/restaurant/kellys-bar-matsal-goteborg",
+"go-blindmango":"https://www.restrate.se/restaurant/blind-mango-bar-goteborg",
+"go-kalleglader":"https://kalleglader.se/",
+"go-stable":"https://johnscotts.se/kyrkogatan/",
+"go-shotluckan":"https://shotluckan.se/goteborg/"};
 window.PHOTOS={
 };
 window.YEAR={
@@ -164,7 +181,8 @@ window.YEAR={
 "go-milou":2026};
 window.AGE={
 "go-parklane":[22,"22 år. Lørdager 25 år.","arrivalguides.com","https://www.arrivalguides.com/en/Travelguide/Gothenburg/barsandnightlife/park-lane-7715"],
-"go-silverkallan":[25,"25-årsgrense.","Time Out","https://www.timeout.com/sweden/bars-and-pubs/gothenburgs-best-beer-bars"]};
+"go-silverkallan":[25,"25-årsgrense.","Time Out","https://www.timeout.com/sweden/bars-and-pubs/gothenburgs-best-beer-bars"],
+"go-shotluckan":[20,"20 år fredag og lørdag, ellers 18.","Shotluckan","https://shotluckan.se/goteborg/"]};
 window.WARN={
 "go-barhimmel":"Åpent bare om sommeren.",
 "go-yakida":"Aldersgrensen er vanligvis 21 år på fredager.",
@@ -173,7 +191,11 @@ window.WARN={
 "go-ivans":"Ligger på Ringön, over elva.",
 "go-soleil":"Åpent bare om sommeren.",
 "go-taket":"Åpningstidene følger været. Sjekk før du drar.",
-"go-bohemia":"Åpent når det er arrangement. Sjekk programmet."};
+"go-bohemia":"Åpent når det er arrangement. Sjekk programmet.",
+"go-cheers":"Kildene er uenige om åpningstidene. Sjekk med baren før du drar.",
+"go-skal":"Kildene er uenige om åpningstidene. Sjekk med baren før du drar.",
+"go-blindmango":"Kildene er uenige om åpningstidene. Sjekk med baren før du drar.",
+"go-kalleglader":"Kildene er uenige om åpningstidene. Sjekk med baren før du drar."};
 window.HOURS={
 "go-brygghusjt":[[[660,120],[660,120],[660,120],[660,120],[660,180],[660,180],[660,120]],"https://www.novacircle.com/spots/se/gothenburg/jerntorgets-brygghus-cd8740",""],
 "go-sejdeln":[[[900,90],[900,90],[900,90],[900,90],[900,120],[900,120],[900,60]],"https://www.novacircle.com/spots/se/gothenburg/sejdeln-pub-hb-9813e8",""],
@@ -213,7 +235,12 @@ window.HOURS={
 "go-bruk":[["-",[690,60],[690,60],[690,60],[690,60],[1020,60],"-"],"https://www.timeout.com/sweden/bars-and-pubs/gothenburg-best-bars",""],
 "go-winemechlinne":[["-",[960,1380],[960,1380],[960,1380],[900,1380],[900,1380],"-"],"https://www.timeout.com/sweden/bars-and-pubs/gothenburg-best-bars",""],
 "go-ostindiska":[[[960,1380],[960,1380],[960,1380],[960,1380],[900,60],[780,60],[840,1320]],"https://www.timeout.com/sweden/bars-and-pubs/gothenburgs-best-beer-bars",""],
-"go-silverkallan":[[[900,1320],[900,1320],[900,1320],[900,1320],[900,1320],[960,1320],[690,1320]],"https://www.timeout.com/sweden/bars-and-pubs/gothenburgs-best-beer-bars",""]};
+"go-silverkallan":[[[900,1320],[900,1320],[900,1320],[900,1320],[900,1320],[960,1320],[690,1320]],"https://www.timeout.com/sweden/bars-and-pubs/gothenburgs-best-beer-bars",""],
+"go-frankes":[[[960,1380],[960,1380],[960,1380],[960,1380],[960,60],[780,60],[720,1320]],"https://frankes.pub/",""],
+"go-portarthur":[[[900,1320],[900,1320],[900,1380],[900,1380],[900,60],[780,60],[780,1320]],"https://www.restrate.se/restaurant/port-arthur-goteborg",""],
+"go-kellys":[[[960,60],[960,60],[960,60],[960,60],[960,120],[960,120],[960,60]],"https://www.restrate.se/restaurant/kellys-bar-matsal-goteborg",""],
+"go-stable":[["-",[900,1380],[900,1380],[900,1380],[720,1380],[720,1380],[720,1200]],"https://johnscotts.se/kyrkogatan/",""],
+"go-shotluckan":[["-","-","-","-",[1200,180],[1080,180],"-"],"https://shotluckan.se/goteborg/",""]};
 window.SEEN={
 "go-pustervik":"https://www.goteborg.com/platser/pustervik",
 "go-folk":"https://www.goteborg.com/platser/folk",
@@ -312,7 +339,16 @@ window.SEEN={
 "go-bohemia":"https://www.goteborg.com/guider/nya-restauranger-i-goteborg",
 "go-taket":"https://thatsup.co.uk/gothenburg/bar/taket-rooftop-bar/",
 "go-stigbergetsbar":"https://stigbergetsbryggeri.se/bar/",
-"go-milou":"https://www.fooddayme.se/2026/12/03/ganget-bakom-port-du-soleil-oppnar-milou-ny-dinner-och-cocktailklubb-i-goteborg/"};
+"go-milou":"https://www.fooddayme.se/2026/12/03/ganget-bakom-port-du-soleil-oppnar-milou-ny-dinner-och-cocktailklubb-i-goteborg/",
+"go-cheers":"https://www.yelp.se/biz/cheers-pub-g%C3%B6teborg",
+"go-frankes":"https://frankes.pub/",
+"go-portarthur":"https://www.restrate.se/restaurant/port-arthur-goteborg",
+"go-skal":"https://nightlife.se/klubb/skal-pub",
+"go-kellys":"https://www.restrate.se/restaurant/kellys-bar-matsal-goteborg",
+"go-blindmango":"https://www.restrate.se/restaurant/blind-mango-bar-goteborg",
+"go-kalleglader":"https://kalleglader.se/",
+"go-stable":"https://johnscotts.se/kyrkogatan/",
+"go-shotluckan":"https://shotluckan.se/goteborg/"};
 window.LISTED={
 };
 window.SHUT={
@@ -443,7 +479,16 @@ window.STEMNING={
 "go-bohemia":"~Drevet av musikere, og det høres.",
 "go-taket":"~Elva, broene og sola på vei ned.",
 "go-stigbergetsbar":"~Fersk øl og folk som diskuterer humle.",
-"go-milou":"~Middagen glir over i klubb uten at du merker det."};
+"go-milou":"~Middagen glir over i klubb uten at du merker det.",
+"go-cheers":"~Kamp på skjermen og naboer rundt bordet.",
+"go-frankes":"~Ta på skjerfet og kom i god tid før kampen.",
+"go-portarthur":"~Verdt turen over elva for en øl som er brygget her.",
+"go-skal":"~Ned i kjelleren, opp med glasset.",
+"go-kellys":"~Passer fint som første stopp på Långgatorna. Og siste.",
+"go-blindmango":"~Litt søtt, litt sterkt og veldig lett å like.",
+"go-kalleglader":"~Navnet lover glad stemning, og det holder.",
+"go-stable":"~Rolig pub med god mat, midt i handlegatene.",
+"go-shotluckan":"~Høy lyd, små glass og stor gjeng."};
 window.EVENTS=[
 ["2026-12-27","19:00","go-pustervik","Tammy tolkar Tom Waits","https://www.pustervik.nu/evenemang/tammy-tolkar-tom-waits-26"],
 ["2026-12-27","19:00","go-unity","Mellomjulsjam, 100 kr","https://www.unityjazz.se/program"],
@@ -489,9 +534,9 @@ window.BILLIG=[
 {"kr":43,"s":"0,4 l","l":0.4,"d":"c","k":"ol","id":"go-kingshead","m":"Falcon Export."},
 {"kr":59,"s":"0,4 l","l":0.4,"d":"c","k":"ol","id":"go-beerista","m":"Laveste ølpris. Glasset er regnet som 0,4 liter."},
 {"kr":52,"s":"0,4 l","l":0.4,"d":"c","k":"ol","id":"go-streetlife","m":"Laveste ølpris. Glasset er regnet som 0,4 liter."},
-{"kr":38,"s":"0,5 l","l":0.5,"d":"c","k":"ol","n":"Silverkällan","a":"Älvsborgsgatan 31","o":"Göteborg","m":"Falcon eller Eriksberg. Aldersgrensen er 25 år."},
-{"kr":30,"s":"0,4 l","l":0.4,"d":"c","k":"ol","n":"Silverkällan","a":"Älvsborgsgatan 31","o":"Göteborg","m":"Falcon. Pris fra Time Out, 2026."},
-{"kr":39,"s":"0,4 l","l":0.4,"d":"c","k":"ol","n":"Shotluckan","a":"Viktoriagatan 3","o":"Göteborg","m":"Heineken."},
+{"kr":38,"s":"0,5 l","l":0.5,"d":"c","k":"ol","m":"Falcon eller Eriksberg. Aldersgrensen er 25 år.","id":"go-silverkallan"},
+{"kr":30,"s":"0,4 l","l":0.4,"d":"c","k":"ol","m":"Falcon. Pris fra Time Out, 2026.","id":"go-silverkallan"},
+{"kr":39,"s":"0,4 l","l":0.4,"d":"c","k":"ol","m":"Heineken.","id":"go-shotluckan"},
 {"kr":39,"s":"0,4 l","l":0.4,"d":"c","k":"ol","n":"Vasa Brygghus","a":"Vasaplatsen","o":"Göteborg","m":"Fra lista over byens billigste øl."},
 {"kr":39,"s":"0,4 l","l":0.4,"d":"c","k":"ol","n":"J.A. Pripps Pub & Café","a":"","o":"Göteborg","m":"Fra lista over byens billigste øl."},
 {"kr":30,"s":"0,33 l","l":0.33,"d":"c","k":"ol","n":"Benne Pastabar Kvillebäcken","a":"Långängen 7","o":"Göteborg","m":"Stella Artois."}];
@@ -514,3 +559,5 @@ window.QUIZ=[
 {"d":6,"t":"18.00","s":"Musikkquiz","k":"musikk","u":"https://www.goteborg.com/en/guides/quiz-nights-in-gothenburg","id":"go-notting"},
 {"d":6,"t":"19.00","s":"Pubquiz","k":"allmenn","u":"https://www.goteborg.com/en/guides/quiz-nights-in-gothenburg","n":"Kellys","a":"Andra Långgatan 28"}];
 window.NY27=1;
+// Ekstra bilder per bar
+window.ROM={"go-sejdeln":"drink","go-tullen":"drink","go-melody":"scene","go-lounges":"utsikt","go-heaven":"drink","go-poppels":"drink","go-tranquilo":"livlig"};

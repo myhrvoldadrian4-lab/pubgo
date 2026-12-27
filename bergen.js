@@ -125,7 +125,10 @@ window.BARS=[
 ["bg-schmidt","Frk. Schmidt","Engen og Ole Bulls plass","Vaskerelven 14","Øl","Gastropub i Vaskerelven.","Livlig",5.32198,60.39115],
 ["bg-okidoki","Okidoki","Nygårdshøyden","Nygårdsgaten 29","Cocktail","Bar med gatemat i Nygårdsgaten.","Livlig",5.3281,60.38792],
 ["bg-kniksen","Kniksen Sportsbar","Utenfor sentrum","Folke Bernadottes vei 52","Øl","Sportsbar på Oasen i Fyllingsdalen. Kåret til årets sportsbar i 2025.","Sport Musikk Livlig",5.28889,60.35043],
-["bg-klubbennhh","Klubben NHH","Sandviken","Helleveien 30","Øl","Studentbaren i kjelleren på NHH.","Livlig",5.30242,60.42293]];
+["bg-klubbennhh","Klubben NHH","Sandviken","Helleveien 30","Øl","Studentbaren i kjelleren på NHH.","Livlig",5.30242,60.42293],
+["bg-kava","Kava Roofgarden","Bryggen og Torget","Strandgaten 15","Nattklubb","Nattklubb med takterrasse i sjuende etasje på Kløverhuset.","Dans Utsikt",5.3226,60.39428],
+["bg-bark","BARK Mat- og vinbar","Nordnes","Baneveien 16","Vin","Mat- og vinbar i Baneveien.","Rolig",5.31658,60.39235],
+["bg-speilbaren","Speilbaren","Bryggen og Torget","Torgallmenningen 2","Cocktail","Cocktail- og vinbar i tredje etasje på Bergen Børs Hotel.","Fint Rolig",5.32625,60.3939]];
 window.HISTORY={
 "bg-hulen":["Hulen ligger i et tidligere tilfluktsrom i fjellet under Nygårdshøyden. Studentene bygde det om, og stedet åpnet 17. mai 1969. Det regnes som Nord-Europas eldste rockeklubb og rommer 320 personer. Motorpsycho, Thurston Moore og Lykke Li er blant dem som har spilt her.","Wikipedia","https://no.wikipedia.org/wiki/Hulen","Visit Bergen","https://en.visitbergen.com/food-and-drink/hulen-bergen-p7139473"],
 "bg-opera":["Café Opera åpnet i 1985, og skriver selv at det var her cappuccinoen først kom til Bergen. Siden 90-tallet har stedet også vært kjent for klubbkveldene sine.","Falstaff","https://www.falstaff.com/en/cafes/cafe-opera","Visit Bergen","https://en.visitbergen.com/food-and-drink/cafe-opera-p6214833"],
@@ -162,7 +165,10 @@ window.WEB={
 "bg-magda":"https://www.magdabar.no/",
 "bg-bellini":"http://www.barbellini.no/",
 "bg-schmidt":"https://www.frkschmidt.no/",
-"bg-kniksen":"https://kniksensportsbar.no/"};
+"bg-kniksen":"https://kniksensportsbar.no/",
+"bg-speilbaren":"https://www.debergenske.no/no/bergen/barer/speilbaren/",
+"bg-kava":"https://www.kavaroofgarden.no/contact",
+"bg-bark":"https://en.visitbergen.com/food-and-drink/bark-mat-og-vinbar-p7577903"};
 window.PHOTOS={
 };
 window.YEAR={
@@ -222,7 +228,9 @@ window.WARN={
 "bg-kurerbar":"Studentbarer kan være stengt i ferier og eksamenstid.",
 "bg-rederiet":"Studentbarer kan være stengt i ferier og eksamenstid.",
 "bg-programmerbar":"Studentbarer kan være stengt i ferier og eksamenstid.",
-"bg-rommet":"Åpner også når det er arrangement."};
+"bg-rommet":"Åpner også når det er arrangement.",
+"bg-speilbaren":"Baren ligger inne på hotellet. Åpen tirsdag til lørdag.",
+"bg-kava":"Én kilde sier at stedet er midlertidig stengt, men deres egen side viser åpent på lørdager. Sjekk før du drar."};
 window.HOURS={
 "bg-folk":[[[660,210],[660,210],[660,210],[660,210],[660,210],[660,210],[660,210]],"https://www.studybergen.com/guide-to-bergen/eat-og-drink/going-out-for-a-drink",""],
 "bg-privaten":[[[960,90],[960,90],[960,90],[960,90],[960,180],[780,180],[960,90]],"https://www.studybergen.com/guide-to-bergen/eat-og-drink/going-out-for-a-drink",""],
@@ -333,7 +341,10 @@ window.HOURS={
 "bg-rederiet":[["-","-","-",[1080,null],"-","-","-"],"https://www.studybergen.com/guide-to-bergen/eat-og-drink/going-out-for-a-drink",""],
 "bg-programmerbar":[["-","-","-","-",[960,null],"-","-"],"https://www.studybergen.com/guide-to-bergen/eat-og-drink/going-out-for-a-drink",""],
 "bg-kniksen":[[[720,0],[720,0],[720,0],[720,0],[720,150],[720,150],[780,0]],"https://kniksensportsbar.no/",""],
-"bg-klubbennhh":[[[960,1200],[960,1200],[960,1200],[960,1200],[960,1200],"-","-"],"https://www.utdanningibergen.no/studiebyen-bergen/kafe-og-uteliv/utesteder-og-barer",""]};
+"bg-klubbennhh":[[[960,1200],[960,1200],[960,1200],[960,1200],[960,1200],"-","-"],"https://www.utdanningibergen.no/studiebyen-bergen/kafe-og-uteliv/utesteder-og-barer",""],
+"bg-speilbaren":[["-",[1080,60],[1080,60],[1080,60],[1080,60],[1080,60],"-"],"https://www.debergenske.no/no/bergen/barer/speilbaren/",""],
+"bg-kava":[["-","-","-","-","-",[1320,150],"-"],"https://www.kavaroofgarden.no/contact",""],
+"bg-bark":[[[660,1320],[660,1320],[660,1320],[660,1320],[660,1320],[780,1320],"-"],"https://en.visitbergen.com/food-and-drink/bark-mat-og-vinbar-p7577903",""]};
 window.SEEN={
 "bg-folk":"https://www.studybergen.com/guide-to-bergen/eat-og-drink/going-out-for-a-drink",
 "bg-privaten":"https://www.studybergen.com/guide-to-bergen/eat-og-drink/going-out-for-a-drink",
@@ -458,7 +469,10 @@ window.SEEN={
 "bg-schmidt":"https://www.frkschmidt.no/",
 "bg-okidoki":"https://www.falstaff.com/nordics/streetfood/okidoki",
 "bg-kniksen":"https://kniksensportsbar.no/",
-"bg-klubbennhh":"https://www.utdanningibergen.no/studiebyen-bergen/kafe-og-uteliv/utesteder-og-barer"};
+"bg-klubbennhh":"https://www.utdanningibergen.no/studiebyen-bergen/kafe-og-uteliv/utesteder-og-barer",
+"bg-speilbaren":"https://www.debergenske.no/no/bergen/barer/speilbaren/",
+"bg-kava":"https://www.kavaroofgarden.no/contact",
+"bg-bark":"https://en.visitbergen.com/food-and-drink/bark-mat-og-vinbar-p7577903"};
 window.LISTED={
 };
 window.SHUT={
@@ -601,7 +615,10 @@ window.STEMNING={
 "bg-schmidt":"~Kom for maten og bli sittende for ølet.",
 "bg-okidoki":"~Uhøytidelig, med noe godt å spise til drinken.",
 "bg-kniksen":"~Kom tidlig når Brann spiller. Du blir ikke alene.",
-"bg-klubbennhh":"~Studentpriser og folk som snakker om eksamen, eller prøver å la være."};
+"bg-klubbennhh":"~Studentpriser og folk som snakker om eksamen, eller prøver å la være.",
+"bg-speilbaren":"~Pynt deg litt og ta heisen opp til drinkene.",
+"bg-kava":"~Dansegulv øverst i byen, med lysene under deg.",
+"bg-bark":"~God mat, et glass ved siden av og ingen hast."};
 window.EVENTS=[
 ["2026-12-26","16:00","bg-biblioteket","Jazzpotet: Michael Barnes, juleøkt","https://en.visitbergen.com/whats-on/jazzpotet-michael-barnes-christmas-holiday-session-p8726123"],
 ["2026-12-26","21:00","bg-noestebo","Creedence Christmas Forever","https://en.visitbergen.com/whats-on/creedence-christmas-forever-p8709773"],
@@ -695,3 +712,5 @@ window.QUIZ=[
 {"d":6,"t":"19.00","s":"Allmennquiz","k":"allmenn","u":"https://www.norgesquizforbund.no/arrangementer/finn-din-pubquiz/","id":"bg-verden"},
 {"d":6,"t":"20.00","s":"Allmennquiz","k":"allmenn","u":"https://www.norgesquizforbund.no/arrangementer/finn-din-pubquiz/","id":"bg-hector"}];
 window.NY27=1;
+// Ekstra bilder per bar
+window.ROM={"bg-folk":"drink","bg-sjoboden":"gammel","bg-hector":"drink","bg-korsika":"ute","bg-salong":"drink","bg-kjott":"drink","bg-opplett":"drink","bg-camping":"spill","bg-vinyl":"gammel","bg-oconnors":"gammel","bg-raevedilter":"drink","bg-saapas":"drink","bg-husetpub":"drink","bg-adfontes":"drink","bg-felle":"gammel","bg-klubbennhh":"drink"};

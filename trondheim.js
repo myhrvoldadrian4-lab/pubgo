@@ -436,7 +436,7 @@ window.BILLIG=[
 {"kr":72,"s":"0,5 l","l":0.5,"d":"c","k":"ol","id":"tr-skydsstation","st":1,"nar":"Studentpris"},
 {"kr":74,"s":"0,4 l","l":0.4,"d":"c","k":"ol","n":"Mormors Stue","a":"Nedre Enkeltskillingsveita","o":"Trondheim"},
 {"kr":74,"s":"0,33 l","l":0.33,"d":"c","k":"ol","id":"tr-singsing"},
-{"kr":75,"s":"0,44 l","l":0.44,"d":"c","k":"ol","n":"E.C. Dahls Pub & Kjøkken","a":"Strandveien 71","o":"Trondheim"},
+{"kr":75,"s":"0,44 l","l":0.44,"d":"c","k":"ol","id":"tr-dahls"},
 {"kr":77,"s":"0,33 l","l":0.33,"d":"c","k":"ol","id":"tr-ramp"},
 {"kr":79,"s":"0,5 l","l":0.5,"d":"c","k":"ol","id":"tr-kingtr","st":1,"nar":"Studentpris"},
 {"kr":79,"s":"0,4 l","l":0.4,"d":"c","k":"ol","n":"Lager11","a":"Nyhavna","o":"Trondheim","st":1,"nar":"Studentpris"},
@@ -468,3 +468,5 @@ window.QUIZ=[
 {"d":4,"t":"19.00","s":"Musikkquiz","k":"musikk","u":"https://www.norgesquizforbund.no/arrangementer/finn-din-pubquiz/","id":"tr-samfundet","m":"Følger semesteret."},
 {"d":4,"t":"19.00","s":"Allmennquiz","k":"allmenn","u":"https://www.norgesquizforbund.no/arrangementer/finn-din-pubquiz/","id":"tr-ladejarlen"}];
 window.NY27=1;
+// Ekstra bilder per bar
+window.ROM={"tr-larssen":"drink","tr-spontan":"drink","tr-rockcity":"drink","tr-trondheimcamping":"spill","tr-kieglekroa":"gammel","tr-centrum":"spill","tr-metro":"drink","tr-ladejarlen":"drink","tr-daglighallen":"livlig"};

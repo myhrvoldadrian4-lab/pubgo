@@ -81,7 +81,10 @@ window.BARS=[
 ["ma-mist","Mist","Gamla staden","Mäster Johansgatan 4","Cocktail","Cocktailbar ved Lilla torg, åpnet i desember 2026.","Fint Rolig",12.99792,55.60649],
 ["ma-ola","Olá","Gamla staden","Kungsgatan 2","Øl","Portugisisk ølsted i Kungsgatan, åpnet i 2026.","Livlig",13.00563,55.59984],
 ["ma-gaji","Gaji","Gamla staden","Engelbrektsgatan 2","Cocktail","Cocktailbar nær Lilla torg.","Fint",12.99739,55.60531],
-["ma-grand","Grand Malmö","Möllan","Monbijougatan 17","Cocktail","Restaurant, bar og klubb i Monbijougatan.","Dans Livlig",13.0098,55.59496]];
+["ma-grand","Grand Malmö","Möllan","Monbijougatan 17","Cocktail","Restaurant, bar og klubb i Monbijougatan.","Dans Livlig",13.0098,55.59496],
+["ma-zymologi","Zymologi","Möllan","Friisgatan 10","Vin","Mat- og drikkested på Friisgatan.","Rolig",13.00501,55.59504],
+["ma-pizzaspecial","Pizza Special Mat och Pub","Kirseberg og øst","Spånehusvägen 81","Øl","Nabolagspub med pizza på Spånehusvägen.","Rolig",13.02342,55.59402],
+["ma-cincin","Cin Cin Vinbar","Möllan","Sankt Knuts väg 7","Vin","Liten vinbar ved S:t Knuts torg.","Rolig",13.01404,55.59684]];
 window.HISTORY={
 "ma-moriska":["Tegnet i 1902 av arkitekten A. W. Krenzisky, med kupler og buer. Paviljongen sto stengt i flere tiår før den åpnet igjen.","Malmö stad","https://malmo.se/Folkets-Park/Verksamheter/Moriska-Paviljongen.html"],
 "ma-victoria":["Tegnet av Axel Stenberg og åpnet som kino i 1912, med 500 plasser. Her var det revy på 1940-tallet og film til 1974. I 1981 åpnet huset igjen som kulturhus.","Malmö stad","https://malmo.se/Aktuellt/Artiklar-Malmo-stad/2026-12-17-Victoriateaterns-historia-uppmarksammas-med-minnesskylt.html"],
@@ -101,7 +104,10 @@ window.WEB={
 "ma-kiosko":"https://barkiosko.se",
 "ma-mrsbrown":"https://www.mrsbrown.se/",
 "ma-shotluckan":"https://shotluckan.se/malmo/",
-"ma-mist":"https://www.mistcocktails.se/"};
+"ma-mist":"https://www.mistcocktails.se/",
+"ma-zymologi":"https://www.zymologi.se/",
+"ma-pizzaspecial":"https://pizzaspecial.se/",
+"ma-cincin":"https://cincinvinbar.se/"};
 window.PHOTOS={
 };
 window.YEAR={
@@ -158,7 +164,10 @@ window.HOURS={
 "ma-kiosko":[["-",[960,0],[960,0],[960,0],[960,60],[900,60],[900,0]],"https://barkiosko.se",""],
 "ma-shotluckan":[["-","-",[1080,120],[1080,120],[960,180],[960,180],"-"],"https://shotluckan.se/malmo/",""],
 "ma-mist":[["-","-",[1020,1380],[1020,1380],[960,0],[960,0],"-"],"https://www.mistcocktails.se/",""],
-"ma-grand":[["-","-",[1020,0],[1020,0],[1020,180],[1020,180],"-"],"https://malmocity.se/en/nattklubbar-barer-i-malmo/",""]};
+"ma-grand":[["-","-",[1020,0],[1020,0],[1020,180],[1020,180],"-"],"https://malmocity.se/en/nattklubbar-barer-i-malmo/",""],
+"ma-zymologi":[[[900,1320],[900,1320],[900,1320],[900,1320],[900,1380],[720,1380],"-"],"https://www.zymologi.se/",""],
+"ma-pizzaspecial":[[[870,1380],[870,1380],[870,1380],[870,1380],[720,1440],[720,1440],[720,1320]],"https://pizzaspecial.se/",""],
+"ma-cincin":[["-",[1020,1320],[1020,1320],[1020,1320],[960,1380],[960,1380],"-"],"https://cincinvinbar.se/",""]};
 window.SEEN={
 "ma-careof":"https://www.arrivalguides.com/en/Travelguide/MALMO/barsandnightlife/care-of-120699",
 "ma-greenlion":"https://www.novacircle.com/spots/se/malmo/the-green-lion-pub-e76ecf",
@@ -202,7 +211,10 @@ window.SEEN={
 "ma-mist":"https://www.mistcocktails.se/",
 "ma-ola":"https://www.falstaff.com/nordics/news/malmoe-gets-its-first-portuguese-inspired-bar-with-ola",
 "ma-gaji":"https://www.falstaff.com/en/bars/gaji",
-"ma-grand":"https://malmocity.se/en/nattklubbar-barer-i-malmo/"};
+"ma-grand":"https://malmocity.se/en/nattklubbar-barer-i-malmo/",
+"ma-zymologi":"https://www.zymologi.se/",
+"ma-pizzaspecial":"https://pizzaspecial.se/",
+"ma-cincin":"https://cincinvinbar.se/"};
 window.LISTED={
 };
 window.SHUT={
@@ -293,7 +305,10 @@ window.STEMNING={
 "ma-mist":"~Helt ny, så du kan si at du var der først.",
 "ma-ola":"~Kald øl, sjømat og litt Lisboa.",
 "ma-gaji":"~Drinker du ikke klarer å lage hjemme.",
-"ma-grand":"~Middag, drinker og dansegulv under samme tak."};
+"ma-grand":"~Middag, drinker og dansegulv under samme tak.",
+"ma-zymologi":"~For nysgjerrige. Spør hva de har åpnet i dag.",
+"ma-pizzaspecial":"~Pizza og en øl. Noen kvelder trenger ikke mer.",
+"ma-cincin":"~Lite sted, stort utvalg og noen som kan svare."};
 window.EVENTS=[
 ["2027-01-23","22:00","ma-planb","Nostalgiklubben","https://www.spelning.se/malmo/plan-b"],
 ["2027-01-29","","ma-slagthuset","Björnstammen","https://www.mynewsdesk.com/se/kulturbolaget/pressreleases/den-svenska-bjoernstammen-aatervaender-till-scenen-besoeker-malmoe-med-regnturne-3446372"],
@@ -326,3 +341,5 @@ window.QUIZ=[
 {"d":2,"t":"","s":"Pubquiz","k":"allmenn","u":"https://www.arrivalguides.com/en/Travelguide/MALMO/barsandnightlife/pickwick-pub-12803","id":"ma-pickwick","m":"Sjekk tiden med puben."},
 {"d":3,"t":"","s":"Pubquiz","k":"allmenn","u":"https://www.arrivalguides.com/en/Travelguide/Malmo/barsandnightlife/fagans-12804","id":"ma-fagans","m":"Sjekk tiden med puben."}];
 window.NY27=1;
+// Ekstra bilder per bar
+window.ROM={"ma-terrace":"drink","ma-blabaten":"ute","ma-sherlock":"gammel","ma-moosehead":"drink","ma-pickwick":"drink","ma-kolma":"livlig","ma-julie":"drink","ma-lillavin":"drink","ma-malmobrew":"livlig","ma-massing":"drink","ma-gaji":"drink"};

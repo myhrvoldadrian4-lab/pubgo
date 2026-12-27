@@ -345,7 +345,14 @@ window.BARS=[
 ["nieu","Nieu Grünerløkka","Grünerløkka","Chr. Krohgs gate 60","Øl","Sportsbar, vinbar og humorscene i samme hus.","Sport Spill Livlig",10.75996,59.91733],
 ["grusgrus","Grus Grus","Torshov og Sagene","Waldemar Thranes gate 70","Vin","Liten vinbar bak en glassdør i Tranen.","Rolig Fint",10.74934,59.92817],
 ["smeltehagen","Smeltehagen","Vest","Hegdehaugsveien 32","Cocktail","Bakgård i Hegdehaugsveien med drinker, vin og øl på tapp.","Ute Livlig",10.72653,59.92176],
-["savoybar","Savoy bar","Sentrum","Universitetsgata 11","Cocktail","Hotellbar i gamle Savoy, åpnet høsten 2026.","Fint Rolig",10.73813,59.91668]];
+["savoybar","Savoy bar","Sentrum","Universitetsgata 11","Cocktail","Hotellbar i gamle Savoy, åpnet høsten 2026.","Fint Rolig",10.73813,59.91668],
+["miamibar","Miami Bar","Vest","Fridtjof Nansens plass 8","Cocktail","Bar ved Rådhuset, åpen onsdag til lørdag.","Livlig",10.73522,59.91245],
+["jakobshage","Jakobs Hage","Grünerløkka","Hausmanns gate 14","Øl","Uteservering ved Kulturkirken Jakob, åpner vanligvis i mai.","Ute",10.75429,59.918],
+["mastermind","Mastermind","Grønland og Tøyen","Schweigaards gate 17","Spill","Bar med spill, musikk og drinker ved Bjørvika.","Livlig",10.76149,59.91059],
+["mastermindtg","Mastermind Telegrafen","Sentrum","Prinsens gate 20A","Spill","Bar med spill, musikk og drinker i Telegrafen.","Livlig",10.74258,59.91152],
+["jubel","Jubel på Adamstuen","Vest","Ullevålsveien 68","Vin","Nabolagsbistro og bar på Adamstuen, med uteservering.","Rolig Ute",10.73616,59.93159],
+["cafeskansen","Café Skansen","Sentrum","Rådhusgata 32","Øl","Kafé og restaurant mellom Rådhuset og Akershus festning.","Ute",10.73892,59.9102],
+["royalgastropub","Royal Gastropub","Sentrum","Jernbanetorget 1","Øl","Gastropub i Østbanehallen, rett ved togene.","Livlig",10.75201,59.91042]];
 window.HISTORY={
 "scotsman":["Scotsman åpnet i 1974 i Karl Johans gate 17. Våren 2024 flyttet puben til nummer 35 i samme gate.","lokalhistoriewiki.no","https://lokalhistoriewiki.no/wiki/The_Scotsman"],
 "svanen":["Svaneapoteket holdt til her, og innredningen stammer i stor grad fra slutten av 1800-tallet. I kjelleren lå apotekets laboratorium. Det gamle interiøret er vernet. Christianias første Svaneapotek åpnet i 1628. Baren drives av Yunus Yildiz, som tidligere jobbet på Himkok, og kom på 32. plass på The World’s 50 Best Bars i 2025.","The World’s 50 Best Bars","https://www.theworlds50best.com/bars/the-list/svanen.html","Wikipedia","https://en.wikipedia.org/wiki/Swan_pharmacy"],
@@ -633,7 +640,14 @@ window.WEB={
 "othilia":"https://grand.no/en/content/othilia-2",
 "wermuteria":"https://www.nedrefossgaard.no/",
 "prindsenhage":"http://www.prindsenhage.no/",
-"nieu":"https://www.nieuscene.no/nieu-grunerlokka"};
+"nieu":"https://www.nieuscene.no/nieu-grunerlokka",
+"miamibar":"https://maps.apple.com/place?place-id=IE5563EBEF84DB897",
+"jakobshage":"https://jakobshage.no/",
+"mastermind":"https://mastermindbar.no/",
+"mastermindtg":"https://mastermindbar.no/apningstider",
+"jubel":"https://jubeladamstuen.no/",
+"cafeskansen":"https://cafeskansen.no/",
+"royalgastropub":"https://www.royalgastropub.no/"};
 window.EVENTS=[
 ["2026-12-26","21:00","rockin","Jærnhand - Motorhead tribute - Lemmyfest","https://teaterfabrikken.no/hva-skjer-i-oslo/jaernhand-motorhead-tribute-lemmyfest/"],
 ["2026-12-27","19:00","rockefeller","Juleshow med Dirty Deeds","https://teaterfabrikken.no/hva-skjer-i-oslo/juleshow-med-dirty-deeds/"],
@@ -871,7 +885,8 @@ window.YEAR={
 "nedre":2016,
 "brutus":2016,
 "string":1998,
-"savoybar":2026};
+"savoybar":2026,
+"jubel":2024};
 window.AGE={
 "rockefeller":[18,"Vanligvis 18 år på konserter. Ta med fysisk legitimasjon.","Rockefeller","https://www.rockefeller.no/"],
 "johndee":[18,"Vanligvis 18 år på konserter. Ta med fysisk legitimasjon.","Rockefeller","https://www.rockefeller.no/"],
@@ -935,7 +950,9 @@ window.WARN={
 "olympen":"Olympen har stengt. De skriver selv at de søker nye drivere til lokalet.",
 "prindsenhage":"Uteservering med sesong. Sjekk med stedet før du drar utenom sommeren.",
 "smeltehagen":"Uteservering med sesong. Sjekk med stedet før du drar utenom sommeren.",
-"grusgrus":"Baren er også omtalt som Tranen Bar. Sjekk tidene før du drar."};
+"grusgrus":"Baren er også omtalt som Tranen Bar. Sjekk tidene før du drar.",
+"jubel":"Kildene er uenige om åpningstidene. Sjekk med baren før du drar.",
+"jakobshage":"Uteservering med sesong. Sjekk med stedet før du drar utenom sommeren."};
 window.HOURS={
 "bowling":[[[720,0],[720,0],[720,0],[720,0],[720,120],[720,120],[720,0]],"https://www.oslobowling.no/",""],
 "streetfood":[[[660,1380],[660,1380],[660,1380],[660,1380],[660,60],[660,180],[720,1320]],"https://oslo-streetfood.no/apningstider","Matbodene stenger kl. 22, og kl. 21 på søndager."],
@@ -1055,7 +1072,11 @@ window.HOURS={
 "barcode":[["-",[900,1380],[900,1380],"?",[900,60],[900,60],"-"],"https://www.spillbarenbarcode.no/","Siden deres oppgir to ulike stengetider for torsdag, 23 og 01."],
 "kunstnernesjur":[["-",[660,1380],[660,1380],[660,1380],[660,1380],[660,1380],[660,1260]],"https://meravoslo.no/nyheter/fire-nye-barer-i-oslo",""],
 "nieu":[["-",[960,60],[960,60],[960,60],[900,180],[780,180],[780,0]],"https://www.nieuscene.no/nieu-grunerlokka",""],
-"grusgrus":[["-","-",[1080,1380],[1080,1380],[1080,0],[1080,0],"-"],"https://meravoslo.no/nyheter/hit-kan-du-ta-med-tinderdaten",""]};
+"grusgrus":[["-","-",[1080,1380],[1080,1380],[1080,0],[1080,0],"-"],"https://meravoslo.no/nyheter/hit-kan-du-ta-med-tinderdaten",""],
+"miamibar":[["-","-",[960,180],[960,180],[960,180],[1080,180],"-"],"https://maps.apple.com/place?place-id=IE5563EBEF84DB897",""],
+"mastermindtg":[[[900,150],[900,150],[900,150],[900,150],[900,210],[900,210],"-"],"https://mastermindbar.no/apningstider",""],
+"cafeskansen":[[[690,1320],[690,1320],[690,1320],[690,1320],[690,1320],[720,1320],"-"],"https://cafeskansen.no/",""],
+"royalgastropub":[[[660,1380],[660,1380],[660,1380],[660,30],[660,30],[660,30],[720,1380]],"https://www.royalgastropub.no/",""]};
 window.SEEN={
 "s4":"https://www.visitoslo.com/en/eat/s4-rooftop",
 "nox":"https://oslofokus.org/barer/nattklubber-i-oslo/",
@@ -1334,7 +1355,14 @@ window.SEEN={
 "nieu":"https://www.nieuscene.no/nieu-grunerlokka",
 "grusgrus":"https://meravoslo.no/nyheter/hit-kan-du-ta-med-tinderdaten",
 "smeltehagen":"https://meravoslo.no/nyheter/tre-sommernyheter-i-oslo",
-"savoybar":"https://vink.aftenposten.no/artikkel/j3dKRn/dette-skjer-i-oslo-i-helgen"};
+"savoybar":"https://vink.aftenposten.no/artikkel/j3dKRn/dette-skjer-i-oslo-i-helgen",
+"miamibar":"https://maps.apple.com/place?place-id=IE5563EBEF84DB897",
+"jakobshage":"https://jakobshage.no/",
+"mastermind":"https://mastermindbar.no/",
+"mastermindtg":"https://mastermindbar.no/apningstider",
+"jubel":"https://jubeladamstuen.no/",
+"cafeskansen":"https://cafeskansen.no/",
+"royalgastropub":"https://www.royalgastropub.no/"};
 window.LISTED={
 "bettola":"https://intravel.net/oslo/nightlife/bettola",
 "gapet":"https://intravel.net/oslo/nightlife/gapet",
@@ -1399,7 +1427,7 @@ window.BILLIG=[
 {"kr":49,"s":"0,5 l","l":0.5,"d":"a","k":"ol","id":"oldirish2","nar":"Kl. 20 til 23","fra":1200,"til":1380},
 {"kr":49,"s":"0,4 l","l":0.4,"d":"a","k":"ol","id":"casablanca","nar":"Tirsdag til lørdag før kl. 22","dg":[1,2,3,4,5],"til":1320},
 {"kr":54,"s":"0,4 l","l":0.4,"d":"b","k":"ol","id":"alchemist","nar":"Før kl. 21","til":1260,"m":"Etter kl. 21 var prisen 68 kr i 2025."},
-{"kr":54,"s":"0,4 l","l":0.4,"d":"b","k":"ol","n":"Mastermind","a":"Schweigaards gate 17","o":"Grønland","nar":"Før kl. 21","til":1260,"m":"Etter kl. 21 var prisen 68 kr i 2025."},
+{"kr":54,"s":"0,4 l","l":0.4,"d":"b","k":"ol","nar":"Før kl. 21","til":1260,"m":"Etter kl. 21 var prisen 68 kr i 2025.","id":"mastermind"},
 {"kr":55,"s":"0,4 l","l":0.4,"d":"a","k":"ol","n":"Los Tacos (flere steder)","a":"","o":"Blant annet Torggata og Bjørvika","nar":"Før kl. 21","til":1260},
 {"kr":59,"s":"0,4 l","l":0.4,"d":"a","k":"ol","n":"Bab Touma","a":"Thorvald Meyers gate 63","o":"Grünerløkka","nar":"Før kl. 21","til":1260},
 {"kr":65,"s":"0,4 l","l":0.4,"d":"b","k":"ol","n":"Rebell","a":"Thorvald Meyers gate 56B","o":"Grünerløkka","nar":"Før kl. 20","til":1200},
@@ -1417,7 +1445,7 @@ window.BILLIG=[
 {"kr":39,"s":"shot","l":null,"d":"b","k":"drikke","n":"Kongens Bodega","a":"Universitetsgata 26","o":"Sentrum","m":"Tequila eller Branca Menta."},
 {"kr":89,"s":"drink","l":null,"d":"b","k":"drikke","n":"Kongens Bodega","a":"Universitetsgata 26","o":"Sentrum","nar":"Kl. 16 til 20","fra":960,"til":1200,"m":"Fem forskjellige drinker å velge mellom."},
 {"kr":57,"s":"shot","l":null,"d":"b","k":"drikke","id":"alchemist","m":"Drinker koster 134 kr."},
-{"kr":57,"s":"shot","l":null,"d":"b","k":"drikke","n":"Mastermind","a":"Schweigaards gate 17","o":"Grønland","m":"Drinker koster 134 kr."},
+{"kr":57,"s":"shot","l":null,"d":"b","k":"drikke","m":"Drinker koster 134 kr.","id":"mastermind"},
 {"kr":66,"s":"glass vin","l":null,"d":"b","k":"drikke","n":"Rebell","a":"Thorvald Meyers gate 56B","o":"Grünerløkka","nar":"Før kl. 20","til":1200,"m":"Gjelder også musserende."},
 {"kr":66,"s":"glass vin","l":null,"d":"b","k":"drikke","n":"Radio Løkka","a":"Thorvald Meyers gate 76B","o":"Grünerløkka","nar":"Før kl. 20","til":1200,"m":"Gjelder også musserende."},
 {"kr":130,"s":"for to","l":null,"d":"b","k":"drikke","n":"No Name Løkka","a":"Thorvald Meyers gate 33","o":"Grünerløkka","nar":"Før kl. 21","til":1260,"m":"Velg mellom vin, prosecco, øl og Aperol Spritz."},
@@ -1847,5 +1875,14 @@ window.STEMNING={
 "nieu":"~Kamp på skjermen, quiz på torsdager og latter fra scenen.",
 "grusgrus":"~Rødt lys i taket og plass til to. Fin for en første date.",
 "smeltehagen":"~Dype sofaer i en lun bakgård. Velg sol eller skygge.",
-"savoybar":"~Hotellbar slik du ser for deg den. Ta på noe pent."};
+"savoybar":"~Hotellbar slik du ser for deg den. Ta på noe pent.",
+"miamibar":"~Sydligere enn Rådhusplassen har rett til å være.",
+"jakobshage":"~Øl i kirkehagen. Det er lov.",
+"mastermind":"~Taperen tar neste runde med utfordringer.",
+"mastermindtg":"~Kom for ett spill, bli for omkampen.",
+"jubel":"~Kom for et glass og bli sittende til brunsjen.",
+"cafeskansen":"~Når sola er framme, vil du sitte ute.",
+"royalgastropub":"~Én øl før toget går. Eller to, om det er forsinket."};
 window.NY27=1;
+// Ekstra bilder per bar
+window.ROM={"eight":"ute","victoria":"scene","whiskybar":"drink,rolig","goodknight":"spill","honolulu":"scene","bla":"ute","bettola":"drink","ringnes":"livlig","perla":"drink","brostein":"drink","major":"gammel","syngpent":"drink","kranen":"livlig","levant":"livlig","sagenebar":"drink","anamcara":"drink","trekanten":"drink","smeltehagen":"drink"};

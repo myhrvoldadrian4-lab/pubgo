@@ -373,3 +373,5 @@ window.QUIZ=[
 {"d":3,"t":"20.00","s":"Allmennquiz","k":"allmenn","u":"https://www.norgesquizforbund.no/arrangementer/finn-din-pubquiz/","id":"sv-gnu"},
 {"d":3,"t":"22.00","s":"Allmennquiz","k":"allmenn","u":"https://www.norgesquizforbund.no/arrangementer/finn-din-pubquiz/","id":"sv-arkivet"}];
 window.NY27=1;
+// Ekstra bilder per bar
+window.ROM={"sv-cementen":"gammel","sv-arkivet":"livlig","sv-valhalla":"drink","sv-espier":"drink","sv-rooftop":"ute","sv-martinique":"scene","sv-bodenbingo":"rolig"};
