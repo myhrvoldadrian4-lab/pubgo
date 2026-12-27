@@ -1,9 +1,9 @@
-// Barer i Trondheim. Samme oppsett som bars.js.
+// Barer. Samme oppsett i alle byer.
 window.BY={"sel":"tr-dengodenabo","TOUR":[["Bakklandet på en kveld","Tre steder mellom trehusene, med Gamle bybro rett ved.",["tr-dengodenabo","tr-antikvariatet","tr-nb6"],["Date","Øl"]],["Første date","Bokhyller, vinkjeller og snacks på gamle fat.",["tr-antikvariatet","tr-kneip","tr-carpediem"],["Date","Vin"]],["Rockerunden","Gitarer hele veien, fra Krambugata til Fjordgata.",["tr-rays","tr-frulundgreen","tr-goodomens"],["Musikk","Øl"]],["Byens bruneste","VinPuls lurer på hvem som er brunest. Finn det ut selv.",["tr-bobbys","tr-larssen","tr-daniel"],["Øl","Venner"]],["Spill og moro","Arkadespill, minigolf og shuffleboard.",["tr-workwork","tr-trondheimcamping","tr-boxer"],["Venner"]],["Live i Midtbyen","Tre små scener i gangavstand.",["tr-moskus","tr-cafe3b","tr-rays"],["Musikk","Øl"]],["Vinkveld","Tre vinbarer med hver sin smak.",["tr-spontan","tr-carpediem","tr-kneip"],["Date","Vin"]],["Fint i glasset","Cocktails, utsikt og 10 000 flasker.",["tr-britanniabar","tr-vinbarenbrit","tr-kombo"],["Date","Vin"]],["Solsiden langs kaia","Fra pumpehus til dokk.",["tr-dokkhuset","tr-blaest","tr-lokka"],["Venner","Øl"]],["Kampdag","Tre puber der kampen er viktigst.",["tr-threelions","tr-lillelondon","tr-macbeth"],["Venner","Øl"]],["Studentrunden","Tre lokaler i det røde huset. Sjekk at semesteret er i gang.",["tr-edgar","tr-strossa","tr-bodegaen"],["Venner","Øl"]],["Klubbkveld i Nordre","Cocktail først, dansegulv etterpå.",["tr-raus","tr-studio26","tr-downtown"],["Venner","Musikk"]],["Godt øl","Eget brygg, håndverksøl og belgisk.",["tr-trmikro","tr-oex","tr-habitat"],["Øl","Venner"]],["Syng med","Ønsk en låt, og lei et eget rom.",["tr-barcircus","tr-singsing"],["Venner","Musikk"]],["Svartlamon og Lademoen","Bydelspuber et stykke fra sentrum.",["tr-ramp","tr-mellomveien","tr-ladejarlen"],["Øl","Venner","Utenfor"]],["Nyhavna","Badstuhus, bunker og pub.",["tr-havet","tr-doraone","tr-kingtr"],["Venner","Utenfor"]],["Ila og Skansen","Seilbåter først, brannstasjon etterpå.",["tr-lilleskansen","tr-ilabrann"],["Date","Utenfor"]],["Under Byscenen","Mat, rock og konsert på samme adresse.",["tr-almas","tr-boxer","tr-byscenen"],["Musikk","Venner"]],["Gamle murer","Kjeller, telegrafsentral og byens eldste pub.",["tr-oex","tr-grafen","tr-kieglekroa"],["Øl","Date"]],["Irsk, engelsk og skotsk","Tre land uten å forlate Midtbyen.",["tr-dublin","tr-lillelondon","tr-macbeth"],["Øl","Venner"]]],"PAGES":[["livemusikk","Livemusikk","Små scener og store saler med konserter.","Musikk","",5],["bakklandet","Barer på Bakklandet","Trehus, brostein og elva like ved.","","Bakklandet",0],["nattklubber","Nattklubber","For deg som vil være ute til det stenger. Sjekk aldersgrensen før du går.","Nattklubb","",11],["spill","Barer med spill","Shuffleboard, arkadespill, brettspill og bowling.","Spill","",4],["vin","Vinbarer","Fra naturvin til en kjeller med 10 000 flasker.","Vin","",6],["sport","Se sport på pub","Puber som viser kampene. Ring gjerne og spør om de viser din.","Sport","",9],["rock-og-metal","Rock og metal","Høy lyd og bandtrøyer.","Rock","",2],["jazz","Jazz og blues","Intimscener, søndagsjazz og bluesklubb.","Jazz","",-1],["historiske-barer","Historiske barer","Gamle kjellere, pakkhus og puber med lang fartstid.","Historisk","",18],["dans","Steder å danse","Dansegulv, disko og klubb.","Dans","",11],["cocktails","Cocktailbarer","Fra Britannia til Nordre gate.","Cocktail","",7],["utsikt","Barer med utsikt","Fjorden, elva eller hele byen.","Utsikt","",-1],["uteservering","Sitte ute","Lekter, dokker og kaier. De fleste er åpne ute bare om sommeren.","Ute","",8],["rolige-barer","Rolige barer","Her kan du høre hva de andre rundt bordet sier.","Rolig","",1],["solsiden","Barer på Solsiden","Kaia ved det gamle verftet.","","Solsiden",8],["studentbarer","Barene på Samfundet","Studentersamfundet og barene ved Gløshaugen.","","Øya og Gløshaugen",10],["lademoen","Lademoen og Nyhavna","Svartlamon, bunkeren og kaiene.","","Lademoen og Nyhavna",14],["fjordgata","Fjordgata og Nordre","Her er det flest steder på liten plass.","","Fjordgata og Nordre",3]],"FRONT":["livemusikk","bakklandet","rock-og-metal","nattklubber","spill","vin","sport","studentbarer"],"HURTIG":["livemusikk","nattklubber","rock-og-metal","spill","vin","sport"],"FLIS":{"kveld":"tr-moskus","quiz":"tr-kieglekroa","billig":"tr-sukkerhuset","venner":"tr-barcircus","barer":"tr-dengodenabo","forslag":"tr-antikvariatet","live":"tr-samfundet","plan":"tr-lokka","runder":"tr-boxer","eldst":"tr-larssen"},"SMAK":[["En rolig kveld","Vin, god prat og lav musikk","tr-nb6",["Rolig","Vin"]],["Full fest","Dansegulv og nattklubb","tr-downtown",["Dans","Nattklubb","Livlig"]],["Musikk på scenen","Konserter, jazz og rock","tr-moskus",["Musikk","Jazz","Rock"]],["Noe å gjøre","Spill, sport og karaoke","tr-workwork",["Spill","Sport","Karaoke"]],["Litt penere","Hotellbarer, cocktails og utsikt","tr-britanniabar",["Fint","Cocktail","Utsikt"]],["Brunt og ekte","Gamle steder med øl i glasset","tr-bobbys",["Historisk","Øl","Retro"]]],"OM":["tr-moskus","tr-dengodenabo","tr-kieglekroa"],"TUR":"Vi gikk over Gamle bybro sammen","HJEM":{"t":[190,0,20],"o":[-900,1150,1450]},"PINS":[["Nidarosdomen",10.3969,63.4269,88],["Gamle bybro",10.4013,63.4282,20],["Kristiansten festning",10.4106,63.4269,34],["Olav Tryggvason",10.3951,63.4305,24],["Samfundet",10.3952,63.4225,30],["Tyholttårnet",10.4319,63.4224,130],["Munkholmen",10.3832,63.451,30],["Rockheim",10.4017,63.4387,34],["Lerkendal",10.4045,63.4123,30],["Solsiden",10.4125,63.4347,24],["Bakklandet",10.4043,63.4293,18],["Gløshaugen",10.4021,63.4193,54]],"TEKST":[["#h1","Hvilke barer i Trondheim har du vært på?",""],["#kart","3D-kart over Trondheim","aria-label"],["#load","Bygger Trondheim i 3D",""],["#qin","Faste quizkvelder i Trondheim. Velg en dag og se hvem som har quiz. De fleste kommer fra lista til Norges Quizforbund, sist oppdatert 22. september 2026.",""],["#bin1","Steder i Trondheim med lave priser. Prisene er meldt inn av folk på Barpris og kan ha økt, så sjekk med stedet før du bestiller.",""],["#bin2","Kilde: <a href=\"https://www.barpris.no/trondheim\" target=\"_blank\" rel=\"noopener\">Barpris</a>, hentet 26. desember 2026. Mange av stedene er også barer på kartet.",""],["#ter","Noen bygningshøyder er anslått. Terrenget er ekte og kommer fra åpne høydedata (Mapzen terrain tiles, med data fra blant andre Kartverket og NASA).",""]],"C":["Hele Trondheim","Midtbyen","Fjordgata og Nordre","Bakklandet","Solsiden","Lademoen og Nyhavna","Ila","Øya og Gløshaugen"]};
 window.BARS=[
 ["tr-goodomens","Good Omens","Fjordgata og Nordre","Fjordgata 60","Øl","Rock- og metalbar i Fjordgata, med konserter i lokalet.","Rock Musikk",10.39642,63.43473],
 ["tr-larssen","Café Larssen","Fjordgata og Nordre","Fjordgata 60","Øl","Bar og liten scene med røtter tilbake til 1941. Trubadurer, band og fotball på skjerm.","Musikk Historisk Sport",10.3966,63.43476],
-["tr-studio26","Studio 26","Fjordgata og Nordre","Nordre gate 26","Nattklubb","Nattklubb i Nordre gate.","Dans Livlig",10.3969,63.43403],
+["tr-studio26","Tempo","Fjordgata og Nordre","Nordre gate 26","Nattklubb","Nattklubb med tre etasjer i Nordre gate. Het Studio 26 før.","Dans Livlig",10.3969,63.43403],
 ["tr-downtown","Downtown","Fjordgata og Nordre","Nordre gate 28","Nattklubb","Stor nattklubb i Nordre gate, med happy hour på øl.","Dans Livlig",10.39688,63.43431],
 ["tr-raus","Raus Bar","Fjordgata og Nordre","Nordre gate 21","Cocktail","Cocktailbar midt i Nordre gate.","Livlig",10.39744,63.434],
 ["tr-mint","The Mint","Fjordgata og Nordre","Nordre gate 23","Nattklubb","Nattklubb i Nordre gate, på samme adresse som Jungel.","Dans Livlig",10.39744,63.43432],
@@ -35,7 +35,7 @@ window.BARS=[
 ["tr-oex","ØX Tap Room","Midtbyen","Munkegata 26","Øl","Bryggeri og bar i en hvelvet kjeller ved Torvet, rundt 300 år gammel.","Historisk Rolig",10.39413,63.43091],
 ["tr-trmikro","Trondhjem Mikrobryggeri","Midtbyen","Prinsens gate 39","Øl","Bryggeripub fra 1998 og eget destilleri fra 2017. Alt ølet brygges på stedet.","Historisk Rolig",10.39231,63.43118],
 ["tr-tyven","Tyven","Midtbyen","Dronningens gate 11","Cocktail","Bar med DJ i Dronningens gate, og en av cocktailbarene Visit Trondheim trekker fram.","Dans Livlig",10.39339,63.43186],
-["tr-lokal","Lokal Bar","Midtbyen","Dronningens gate 12","Cocktail","Cocktailbar, scene og klubb på samme sted, med plass til rundt 500.","Musikk Dans Livlig",10.39851,63.43204],
+["tr-lokal","Aust 63° nord","Midtbyen","Dronningens gate 12","Øl","Pub fra Austmann bryggeri, der Lokal Bar var før.","Livlig",10.39851,63.43204],
 ["tr-britanniabar","Britannia Bar","Midtbyen","Dronningens gate 5","Cocktail","Prisbelønt cocktailbar på Britannia Hotel. Den ble kåret til Norges beste i 2025.","Fint Rolig",10.39872,63.4318],
 ["tr-vinbarenbrit","Vinbaren Britannia","Midtbyen","Dronningens gate 5","Vin","Vinbar i kjelleren på Britannia Hotel, med rundt 10 000 flasker i veggene.","Fint Rolig",10.3989,63.43183],
 ["tr-villanord","VillaNord","Midtbyen","Dronningens gate 26","Cocktail","Bar og restaurant i Dronningens gate.","Livlig",10.39572,63.43205],
@@ -86,7 +86,15 @@ window.BARS=[
 ["tr-lyche","Lyche","Øya og Gløshaugen","Elgeseter gate 1","Øl","Restaurant og bar på Studentersamfundet, drevet av studenter.","Rolig",10.39478,63.42222],
 ["tr-mellom","Mellom Social Space","Øya og Gløshaugen","Professor Brochs gate 8B","Øl","Bar og møteplass på Teknobyen ved Gløshaugen.","Rolig",10.39652,63.41521],
 ["tr-lerkendalsky","Lerkendal Sky Bar","Øya og Gløshaugen","Odd Iversens veg 2","Cocktail","Bar øverst på hotellet ved Lerkendal stadion.","Utsikt Fint",10.40276,63.41219],
-["tr-samfundet","Studentersamfundet","Øya og Gløshaugen","Elgeseter gate 1","Øl","Det runde, røde huset til studentene, med konsertsaler og en rekke barer. Drevet av frivillige.","Musikk Livlig Historisk",10.39505,63.42253]];
+["tr-samfundet","Studentersamfundet","Øya og Gløshaugen","Elgeseter gate 1","Øl","Det runde, røde huset til studentene, med konsertsaler og en rekke barer. Drevet av frivillige.","Musikk Livlig Historisk",10.39505,63.42253],
+["tr-pobel","Pøbel","Fjordgata og Nordre","Nordre gate 24","Cocktail","Cocktailbar i Nordre gate.","Livlig",10.39712,63.43375],
+["tr-noga","NoGa","Fjordgata og Nordre","Nordre gate 11","Cocktail","Bar og mat i Nordre gate, åpen fra lunsj.","Livlig",10.39777,63.43249],
+["tr-dahls","E.C. Dahls Pub & Kjøkken","Lademoen og Nyhavna","Strandveien 71","Øl","Pub og kjøkken på bryggeriet til E.C. Dahls.","Livlig Historisk",10.42701,63.4418],
+["tr-oexsol","ØX Solsiden","Solsiden","Dokkparken 1","Øl","Ølbar fra ØX på Solsiden, åpnet våren 2026.","Livlig Ute",10.41193,63.43371],
+["tr-vanguard","The Vanguard","Midtbyen","Søndre gate 12","Vin","Vinbar i Søndre gate.","Fint Rolig",10.39995,63.43202],
+["tr-vinbritannia","Vinbaren Britannia","Midtbyen","Dronningens gate 5","Vin","Vinbaren på Britannia Hotel.","Fint Rolig",10.39904,63.43186],
+["tr-hector","Héctor","Solsiden","TMV-kaia 25","Cocktail","Meksikansk mat, drinker og dans på Solsiden.","Dans Livlig",10.41098,63.43495],
+["tr-skuret","Kafé Skuret","Fjordgata og Nordre","Fosenkaia 10","Musikk","Kafé og bar på Fosenkaia, med musikk.","Ute Livlig",10.39443,63.43552]];
 window.HISTORY={
 "tr-larssen":["Navnet går tilbake til 1941. I mange år lå kafeen i Thomas Angells gate, før den flyttet til Fjordgata.","VinPuls","https://www.vinpuls.no/blogg/dette-er-de-beste-pubene-og-barene-i-trondheim"],
 "tr-kieglekroa":["Kieglekroa regnes som Trondheims eldste pub. Den oppgir selv 1962, mens VinPuls skriver at Per Borten åpnet den i 1963. Kjeglebanen fra den gang er byttet ut med sjoelbak, et nederlandsk bordspill.","Kieglekroa","https://www.kieglekroa.no/","VinPuls","https://www.vinpuls.no/blogg/dette-er-de-beste-pubene-og-barene-i-trondheim"],
@@ -133,7 +141,13 @@ window.WEB={
 "tr-bodegaen":"https://www.samfundet.no/",
 "tr-lyche":"https://www.samfundet.no/",
 "tr-samfundet":"https://www.samfundet.no/",
-"tr-spontan":"https://www.spontanvinbar.no/"};
+"tr-spontan":"https://www.spontanvinbar.no/",
+"tr-pobel":"https://www.poebel.no/",
+"tr-noga":"https://www.nogabytag.no/",
+"tr-dahls":"http://www.ecdahls.no/",
+"tr-oexsol":"http://oxtap.no/",
+"tr-studio26":"https://clubtempo.no/",
+"tr-lokal":"http://austmann.no/"};
 window.PHOTOS={
 };
 window.YEAR={
@@ -153,12 +167,14 @@ window.YEAR={
 "tr-spontan":2017,
 "tr-rays":2018,
 "tr-nb6":2018,
-"tr-bakklandetol":2026};
+"tr-bakklandetol":2026,
+"tr-oexsol":2026};
 window.AGE={
 "tr-barcircus":[20,"20 års aldersgrense.","barcircus.no","https://www.barcircus.no/info"],
 "tr-trmikro":[20,"20 år etter kl. 22.","tmb.no","https://www.tmb.no/"],
 "tr-byscenen":[18,"De fleste konsertene har 18 års grense.","byscenen.no","https://www.byscenen.no/praktisk-info"],
-"tr-kieglekroa":[20,"20 års aldersgrense.","kieglekroa.no","https://www.kieglekroa.no/"]};
+"tr-kieglekroa":[20,"20 års aldersgrense.","kieglekroa.no","https://www.kieglekroa.no/"],
+"tr-studio26":[20,"20-årsgrense.","Tempo","https://clubtempo.no/"]};
 window.WARN={
 "tr-strossa":"Studentersamfundet holder stengt om sommeren og rundt jul.",
 "tr-daglighallen":"Studentersamfundet holder stengt om sommeren og rundt jul.",
@@ -184,11 +200,14 @@ window.HOURS={
 "tr-selskapssiden":[["-","-","-","-",[1260,120],[1260,120],"-"],"https://www.samfundet.no/informasjon/aapningstider",""],
 "tr-edgar":[[[960,1380],[960,1380],[960,60],[960,60],[960,120],[960,120],[960,1320]],"https://www.samfundet.no/informasjon/aapningstider",""],
 "tr-bodegaen":[["-","-","-","-","-",[1260,120],"-"],"https://www.samfundet.no/informasjon/aapningstider",""],
-"tr-lyche":[[[960,1380],[960,1380],[960,60],[960,1380],[960,120],[960,120],[960,1260]],"https://www.samfundet.no/informasjon/aapningstider",""]};
+"tr-lyche":[[[960,1380],[960,1380],[960,60],[960,1380],[960,120],[960,120],[960,1260]],"https://www.samfundet.no/informasjon/aapningstider",""],
+"tr-pobel":[["-","-",[1200,60],[1200,60],[1140,120],[1140,120],"-"],"https://www.poebel.no/",""],
+"tr-noga":[[[660,1380],[660,1380],[660,1380],[660,1380],[660,150],[660,150],"-"],"https://www.nogabytag.no/",""],
+"tr-studio26":[["-","-","-","-",[1320,210],[1320,210],"-"],"https://clubtempo.no/",""]};
 window.SEEN={
 "tr-goodomens":"https://www.goodomens.no/",
 "tr-larssen":"https://www.vinpuls.no/blogg/dette-er-de-beste-pubene-og-barene-i-trondheim",
-"tr-studio26":"https://www.barpris.no/trondheim",
+"tr-studio26":"https://clubtempo.no/",
 "tr-downtown":"https://www.barpris.no/trondheim",
 "tr-raus":"https://www.barpris.no/trondheim",
 "tr-kombo":"https://visittrondheim.no/restauranter/kombo/",
@@ -252,7 +271,16 @@ window.SEEN={
 "tr-edgar":"https://www.samfundet.no/informasjon/aapningstider",
 "tr-bodegaen":"https://www.samfundet.no/informasjon/aapningstider",
 "tr-lyche":"https://www.samfundet.no/informasjon/aapningstider",
-"tr-samfundet":"https://www.samfundet.no/informasjon/aapningstider"};
+"tr-samfundet":"https://www.samfundet.no/informasjon/aapningstider",
+"tr-pobel":"https://www.poebel.no/",
+"tr-noga":"https://www.nogabytag.no/",
+"tr-dahls":"http://www.ecdahls.no/",
+"tr-oexsol":"http://oxtap.no/",
+"tr-vanguard":"https://visittrondheim.no/en/bars-nightlife/wine-bars/",
+"tr-vinbritannia":"https://visittrondheim.no/en/bars-nightlife/wine-bars/",
+"tr-hector":"https://visittrondheim.no/en/bars-nightlife/music-dancing/",
+"tr-skuret":"https://visittrondheim.no/en/bars-nightlife/music-dancing/",
+"tr-lokal":"http://austmann.no/"};
 window.LISTED={
 };
 window.SHUT={
@@ -307,7 +335,7 @@ window.STEMNING={
 "tr-oex":"Murvegger, lunt lys og eget øl. Kjelleren gjør halve jobben.",
 "tr-trmikro":"Rolig og hyggelig, med bryggekjelene bakerst i rommet.",
 "tr-tyven":"~Lave lamper tidlig, høyere musikk etter hvert.",
-"tr-lokal":"~Du kan ta drinken, konserten og dansingen uten å bytte sted.",
+"tr-lokal":"~Øl fra byen, servert av dem som lager det.",
 "tr-britanniabar":"Elegant, men lett å slappe av i. Et sted å feire noe, eller late som.",
 "tr-vinbarenbrit":"Du sitter midt i vinkjelleren. Stille, vakkert og ikke billig.",
 "tr-villanord":"~Pent dekket tidlig, mer bar enn restaurant sent.",
@@ -358,7 +386,15 @@ window.STEMNING={
 "tr-lyche":"Skikkelig middag til studentpris. Et fint sted å begynne.",
 "tr-mellom":"~Etter jobb og etter forelesning, side om side.",
 "tr-lerkendalsky":"~Hele byen under deg, og stadion rett ned.",
-"tr-samfundet":"Du går deg bort i gangene og finner en ny bar bak hver dør. Best når semesteret er i gang."};
+"tr-samfundet":"Du går deg bort i gangene og finner en ny bar bak hver dør. Best når semesteret er i gang.",
+"tr-pobel":"~En god drink før kvelden bestemmer seg for resten.",
+"tr-noga":"~Lunsj som blir til middag som blir til drinker.",
+"tr-dahls":"~Kortreist øl, bokstavelig talt.",
+"tr-oexsol":"~Mange tappekraner og kort vei til vannet.",
+"tr-vanguard":"~Rolig tempo og noen som gjerne finner et glass til deg.",
+"tr-vinbritannia":"~Hvit duk-følelse uten at du trenger å bestille middag.",
+"tr-hector":"~Taco først, dans etterpå. Ikke omvendt.",
+"tr-skuret":"~Kaikant, lave skuldre og musikk når det passer."};
 window.EVENTS=[
 ["2026-12-26","18:00","tr-havet","Quizkvernas romjulsquiz","https://trdevents.no/"],
 ["2026-12-26","21:00","tr-samfundet","2. juledag på Samfundet","https://www.samfundet.no/arrangement/5825-2-juledag-pa-samfundet-en-tradisjon-for-generasjoner"],
@@ -431,3 +467,4 @@ window.QUIZ=[
 {"d":4,"t":"18.30","s":"Allmennquiz","k":"allmenn","u":"https://www.norgesquizforbund.no/arrangementer/finn-din-pubquiz/","id":"tr-threelions"},
 {"d":4,"t":"19.00","s":"Musikkquiz","k":"musikk","u":"https://www.norgesquizforbund.no/arrangementer/finn-din-pubquiz/","id":"tr-samfundet","m":"Følger semesteret."},
 {"d":4,"t":"19.00","s":"Allmennquiz","k":"allmenn","u":"https://www.norgesquizforbund.no/arrangementer/finn-din-pubquiz/","id":"tr-ladejarlen"}];
+window.NY27=1;

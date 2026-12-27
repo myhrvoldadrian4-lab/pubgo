@@ -1,4 +1,4 @@
-// Barer i Malmö. Samme oppsett som bars.js.
+// Barer. Samme oppsett i alle byer.
 window.BY={"sel":"ma-belle","TOUR":[["Lilla torg","Brostein, varmelamper og en skotsk gitar.",["ma-moosehead","ma-drumbar","ma-lionma"],["Venner","Øl"]],["Kvelden på Möllan","Ølhall, cocktail og et torg fullt av folk.",["ma-olkafeet","ma-belle","ma-nyhavn"],["Venner","Øl"]],["Første date","Vin, noe hemmelig og en rolig prat.",["ma-lenoteca","ma-sherlock","ma-julie"],["Date","Vin"]],["Folkets park","Boule, mat og musikk i samme park.",["ma-boulefp","ma-farihatten","ma-moriska"],["Utenfor","Musikk"]],["Cocktails ved havnen","Start ved vannet og gå innover.",["ma-careof","ma-terrace","ma-kaiseki"],["Date"]],["Ølrunden","Bryggeri, mjød og en liten ølbar.",["ma-malmobrew","ma-meadery","ma-krol"],["Øl","Venner"]],["Pils på tsjekkisk","Skum, kölsch og to utgaver av Pivo.",["ma-pivovg","ma-pivofriis","ma-kolsch"],["Øl"]],["Britisk kveld","Tre puber uten å ta fly.",["ma-bishopsavoy","ma-pickwick","ma-greenlion"],["Øl","Venner"]],["Irsk kveld","Quiz, band og mange nye venner.",["ma-paddys","ma-fagans","ma-drumbar"],["Venner","Musikk"]],["Konsertkveld","Tre scener du bør kjenne.",["ma-babel","ma-inkonst","ma-moriska"],["Musikk"]],["Jazz og ord","Jazzklubb og gammelt teater.",["ma-bullret","ma-victoria","ma-riket"],["Musikk","Date"]],["Vinkveld i Gamla staden","Tre små steder nær hverandre.",["ma-lillavin","ma-gustavino","ma-lenoteca"],["Vin","Date"]],["Davidshall","Små gater og gode glass.",["ma-freja","ma-goose","ma-riket"],["Vin","Date"]],["Dans til tre","For dem som ikke skal opp i morgen.",["ma-centiliter","ma-etage","ma-atemlos"],["Venner","Musikk"]],["Syng med","Karaoke, karaoke og litt mer karaoke.",["ma-icekar","ma-atemlos","ma-scania"],["Venner"]],["Spill og moro","Biljard, boule og konsoll.",["ma-biljardma","ma-bouledr","ma-kappama"],["Venner"]],["Øst i byen","Backarna, smørrebrød og konsert.",["ma-massing","ma-beerditch","ma-planb"],["Øl","Musikk"]],["Brunt og ekte","Steder som ikke har pusset opp for din skyld.",["ma-nobes","ma-olkafeet","ma-haengbar"],["Øl"]]],"PAGES":[["mollan","Barer på Möllan","Bergsgatan, torget og Folkets park.","","Möllan",1],["gamla-staden","Barer i Gamla staden","Lilla torg, Stortorget og gatene rundt.","","Gamla staden",0],["cocktails","Cocktailbarer","Fra havnen til Möllan.","Cocktail","",4],["livemusikk","Livemusikk","Klubber, scener og band på pub.","Musikk","",9],["vin","Vinbarer","Små steder med gode glass.","Vin","",11],["dans","Steder å danse","For deg som ikke skal hjem ennå.","Dans","",13],["spill","Barer med spill","Biljard, boule, quiz og gaming.","Spill","",15],["uteservering","Sitte ute","Torg, park og kai. Mange har åpent ute bare om sommeren.","Ute","",3],["rolige-barer","Rolige barer","Her kan du høre hva de andre rundt bordet sier.","Rolig","",2],["ol","Ølbarer","Bryggerier, puber og ølhaller.","Øl","",5],["davidshall","Barer i Davidshall","Mellom kanalen og Triangeln.","","Davidshall",12],["historiske-barer","Historiske steder","Gamle hus med ny musikk.","Historisk","",3],["havnen","Barer ved havnen","Västra hamnen og området rundt Malmö C.","","Västra hamnen",4],["sport","Se sport på pub","Ring gjerne og spør om de viser kampen din.","Sport","",8]],"FRONT":["mollan","gamla-staden","cocktails","livemusikk","vin","ol","dans","uteservering"],"HURTIG":["livemusikk","cocktails","vin","dans","ol","spill"],"FLIS":{"kveld":"ma-moosehead","quiz":"ma-fagans","billig":"ma-olkafeet","venner":"ma-farihatten","barer":"ma-malmobrew","forslag":"ma-belle","live":"ma-moriska","plan":"ma-careof","runder":"ma-pickwick","eldst":"ma-moriska"},"SMAK":[["En rolig kveld","Vin, god prat og lav musikk","ma-lenoteca",["Rolig","Vin"]],["Full fest","Dansegulv og nattklubb","ma-centiliter",["Dans","Nattklubb","Livlig"]],["Musikk på scenen","Konserter, jazz og rock","ma-babel",["Musikk","Jazz","Rock"]],["Noe å gjøre","Spill, sport og karaoke","ma-biljardma",["Spill","Sport","Karaoke"]],["Litt penere","Cocktails og utsikt","ma-careof",["Fint","Cocktail","Utsikt"]],["Brunt og ekte","Gamle steder med øl i glasset","ma-olkafeet",["Historisk","Øl","Retro"]]],"OM":["ma-moriska","ma-farihatten","ma-belle"],"TUR":"Vi gikk over Möllan sammen","HJEM":{"t":[60,0,-110],"o":[-1100,1150,1350]},"PINS":[["Turning Torso",12.97634,55.61329,200],["Malmöhus",12.98729,55.60478,34],["Rådhuset",13.00164,55.60646,44],["Folkets park",13.01299,55.5948,30],["Malmö stadion",12.98779,55.58366,34],["Kronprinsen",12.98516,55.59841,92]],"PRISTEKST":"Fra prissammenligninger på nett.","TEKST":[["#h1","Hvilke barer i Malmö har du vært på?",""],["#kart","3D-kart over Malmö","aria-label"],["#load","Bygger Malmö i 3D",""],["#qin","Faste quizkvelder i Malmö. Lista er kort fordi få steder i Malmö skriver om quizen sin. Vet du om flere, si fra til oss.",""],["#bin1","Steder i Malmö med lave priser, i svenske kroner. Prisene kan ha økt, så sjekk med stedet før du bestiller.",""],["#bin2","Kilder: <a href=\"https://xn--billigl-f1a.se/malmo/billigaste-olen\" target=\"_blank\" rel=\"noopener\">Billigöl</a>, <a href=\"https://www.thelocal.se/20240322/five-budget-friendly-bars-for-a-night-out-in-malmo\" target=\"_blank\" rel=\"noopener\">The Local</a> og <a href=\"https://vadkostarolen.se/\" target=\"_blank\" rel=\"noopener\">Vad Kostar Ölen</a>, hentet 26. desember 2026. Mange av stedene er også barer på kartet.",""],["#ter","Mange bygningshøyder er anslått. Bygninger og gater kommer fra Overture Maps, med data fra blant andre OpenStreetMap. Terrenget kommer fra åpne høydedata (Mapzen terrain tiles).",""]],"C":["Hele Malmö","Gamla staden","Västra hamnen","Davidshall","Möllan","Kirseberg og øst"]};
 window.BARS=[
 ["ma-careof","Care/Of","Västra hamnen","Fiskehamnsgatan 11C","Cocktail","Cocktailbar i Västra hamnen.","Fint",12.99227,55.60679],
@@ -69,7 +69,19 @@ window.BARS=[
 ["ma-massing","Mässingshornet","Kirseberg og øst","Kirsebergsgatan 32","Øl","Kvarterspub i Kirseberg med livemusikk og ukentlig quiz.","Musikk Spill Rolig",13.03746,55.60918],
 ["ma-rocketbrew","Rocket Brewing Company","Kirseberg og øst","Kosterögatan 6B","Øl","Bryggeri i havneområdet.","Rolig",13.03143,55.61732],
 ["ma-southplains","South Plains Brewing","Kirseberg og øst","Hanögatan 5","Øl","Bryggeri i havneområdet.","Rolig",13.03601,55.61948],
-["ma-olearysma","O'Learys Entré","Kirseberg og øst","Fredsgatan 12","Øl","Sportsbar med bowling ved Entré.","Sport Spill",13.02553,55.6073]];
+["ma-olearysma","O'Learys Entré","Kirseberg og øst","Fredsgatan 12","Øl","Sportsbar med bowling ved Entré.","Sport Spill",13.02553,55.6073],
+["ma-couronne","Couronne Public House","Möllan","Södra Förstadsgatan 36A","Øl","Pub i Södra Förstadsgatan.","Livlig",13.00121,55.5975],
+["ma-ginbaren","Vin & Ginbaren","Gamla staden","Kalendegatan 7","Cocktail","Vin- og ginbar i samme hus som Paddy’s.","Rolig Fint",13.00259,55.60577],
+["ma-melloyello","Mello Yello","Gamla staden","Lilla Torg 1","Cocktail","Bar og restaurant på Lilla torg.","Ute Livlig",12.99914,55.60551],
+["ma-interpool","Interpool","Gamla staden","Stora Nygatan 19","Spill","Biljard og bar i Stora Nygatan.","Spill Livlig",13.00669,55.60404],
+["ma-familypub","Family Pub","Möllan","Nobelvägen 52","Øl","Pub i Nobelvägen, åpen hver dag.","Livlig Retro",13.02037,55.59359],
+["ma-kiosko","Bar Kiosko","Möllan","Nobelvägen 73B","Vin","Vin og tapas i Nobelvägen.","Livlig",13.01507,55.58952],
+["ma-mrsbrown","Mrs Brown","Davidshall","Storgatan 26","Cocktail","Restaurant og cocktailbar i Storgatan. Stengt på søndager.","Fint Rolig",12.99885,55.59971],
+["ma-shotluckan","Shotluckan","Gamla staden","Kalendegatan 26","Nattklubb","Bar for shots og fest i Kalendegatan.","Livlig Dans",13.00366,55.60415],
+["ma-mist","Mist","Gamla staden","Mäster Johansgatan 4","Cocktail","Cocktailbar ved Lilla torg, åpnet i desember 2026.","Fint Rolig",12.99792,55.60649],
+["ma-ola","Olá","Gamla staden","Kungsgatan 2","Øl","Portugisisk ølsted i Kungsgatan, åpnet i 2026.","Livlig",13.00563,55.59984],
+["ma-gaji","Gaji","Gamla staden","Engelbrektsgatan 2","Cocktail","Cocktailbar nær Lilla torg.","Fint",12.99739,55.60531],
+["ma-grand","Grand Malmö","Möllan","Monbijougatan 17","Cocktail","Restaurant, bar og klubb i Monbijougatan.","Dans Livlig",13.0098,55.59496]];
 window.HISTORY={
 "ma-moriska":["Tegnet i 1902 av arkitekten A. W. Krenzisky, med kupler og buer. Paviljongen sto stengt i flere tiår før den åpnet igjen.","Malmö stad","https://malmo.se/Folkets-Park/Verksamheter/Moriska-Paviljongen.html"],
 "ma-victoria":["Tegnet av Axel Stenberg og åpnet som kino i 1912, med 500 plasser. Her var det revy på 1940-tallet og film til 1974. I 1981 åpnet huset igjen som kulturhus.","Malmö stad","https://malmo.se/Aktuellt/Artiklar-Malmo-stad/2026-12-17-Victoriateaterns-historia-uppmarksammas-med-minnesskylt.html"],
@@ -81,23 +93,36 @@ window.HISTORY={
 window.WEB={
 "ma-planb":"https://www.planbmalmo.com/",
 "ma-bishopsavoy":"https://www.bishopsarms.com/",
-"ma-bishopgustav":"https://www.bishopsarms.com/"};
+"ma-bishopgustav":"https://www.bishopsarms.com/",
+"ma-couronne":"https://www.couronne.se/",
+"ma-melloyello":"https://www.melloyello.se/",
+"ma-interpool":"https://www.interpoolmalmo.com/",
+"ma-familypub":"https://familypub.se/",
+"ma-kiosko":"https://barkiosko.se",
+"ma-mrsbrown":"https://www.mrsbrown.se/",
+"ma-shotluckan":"https://shotluckan.se/malmo/",
+"ma-mist":"https://www.mistcocktails.se/"};
 window.PHOTOS={
 };
 window.YEAR={
 "ma-moriska":1902,
 "ma-victoria":1912,
 "ma-atemlos":2026,
-"ma-pivovg":2019};
+"ma-pivovg":2019,
+"ma-mist":2026,
+"ma-ola":2026};
 window.AGE={
-"ma-atemlos":[18,"18 års aldersgrense.","gayout.com","https://www.gayout.com/europe/sweden/malmo/bars/atemlos-malmo"]};
+"ma-atemlos":[18,"18 års aldersgrense.","gayout.com","https://www.gayout.com/europe/sweden/malmo/bars/atemlos-malmo"],
+"ma-shotluckan":[20,"20 år fredag og lørdag, ellers 18.","Shotluckan","https://shotluckan.se/malmo/"],
+"ma-interpool":[21,"21 år etter klokka 19.","Interpool","https://www.interpoolmalmo.com/"]};
 window.WARN={
 "ma-babel":"Åpent når det er konsert eller klubb. Sjekk programmet.",
 "ma-planb":"Åpent når det er konsert eller klubb. Sjekk programmet.",
 "ma-slagthuset":"Åpent når det er arrangement.",
 "ma-victoria":"Åpent når det er arrangement.",
 "ma-inkonst":"Åpent når det er arrangement.",
-"ma-olkafeet":"Vi har ikke funnet sikre åpningstider."};
+"ma-olkafeet":"Vi har ikke funnet sikre åpningstider.",
+"ma-gaji":"Kildene er uenige om adressen. Noen sier Landbygatan 5, rett ved."};
 window.HOURS={
 "ma-careof":[["-",[960,0],[960,0],[960,0],[960,60],[960,60],[960,1320]],"https://www.arrivalguides.com/en/Travelguide/MALMO/barsandnightlife/care-of-120699",""],
 "ma-greenlion":[["-",[960,1380],[960,1380],[960,1380],[900,60],[780,60],"-"],"https://www.novacircle.com/spots/se/malmo/the-green-lion-pub-e76ecf",""],
@@ -124,7 +149,16 @@ window.HOURS={
 "ma-pivofriis":[[[900,1260],[900,1380],[900,1380],[900,1380],[900,1380],[900,1380],[900,1260]],"https://wanderlog.com/place/details/5382477/pivo-friisgatan",""],
 "ma-nobes":[[[840,0],[840,0],[840,0],[840,0],[840,60],[720,60],[720,0]],"https://www.novacircle.com/spots/se/malmo/old-nobes-bodega-8964d8",""],
 "ma-beerditch":[["-",[1020,1380],[1020,1380],[1020,1380],[960,0],[960,0],"-"],"https://www.novacircle.com/spots/se/malmo/beer-ditch-524773",""],
-"ma-massing":[[[900,60],[900,60],[900,60],[900,60],[900,60],[900,60],[900,60]],"https://www.novacircle.com/spots/se/malmo/massingshornet-eb231e",""]};
+"ma-massing":[[[900,60],[900,60],[900,60],[900,60],[900,60],[900,60],[900,60]],"https://www.novacircle.com/spots/se/malmo/massingshornet-eb231e",""],
+"ma-couronne":[[[690,1380],[690,1380],[690,1380],[690,1380],[690,0],[720,0],"-"],"https://www.couronne.se/",""],
+"ma-ginbaren":[["-",[960,0],[960,0],[960,0],[960,120],[960,120],"-"],"https://nightlife.se/stad/malmo/",""],
+"ma-melloyello":[[[930,60],[930,60],[930,60],[930,60],[870,60],[720,60],[720,60]],"https://www.melloyello.se/",""],
+"ma-interpool":[[[1020,60],[1020,60],[1020,60],[1020,60],[1020,60],[885,60],[825,60]],"https://www.interpoolmalmo.com/",""],
+"ma-familypub":[[[660,60],[660,60],[660,60],[660,60],[660,60],[660,60],[660,60]],"https://familypub.se/",""],
+"ma-kiosko":[["-",[960,0],[960,0],[960,0],[960,60],[900,60],[900,0]],"https://barkiosko.se",""],
+"ma-shotluckan":[["-","-",[1080,120],[1080,120],[960,180],[960,180],"-"],"https://shotluckan.se/malmo/",""],
+"ma-mist":[["-","-",[1020,1380],[1020,1380],[960,0],[960,0],"-"],"https://www.mistcocktails.se/",""],
+"ma-grand":[["-","-",[1020,0],[1020,0],[1020,180],[1020,180],"-"],"https://malmocity.se/en/nattklubbar-barer-i-malmo/",""]};
 window.SEEN={
 "ma-careof":"https://www.arrivalguides.com/en/Travelguide/MALMO/barsandnightlife/care-of-120699",
 "ma-greenlion":"https://www.novacircle.com/spots/se/malmo/the-green-lion-pub-e76ecf",
@@ -156,7 +190,19 @@ window.SEEN={
 "ma-olkafeet":"https://www.spottedbylocals.com/malmo/olkafeet/",
 "ma-beerditch":"https://www.novacircle.com/spots/se/malmo/beer-ditch-524773",
 "ma-planb":"https://www.planbmalmo.com/",
-"ma-massing":"https://www.novacircle.com/spots/se/malmo/massingshornet-eb231e"};
+"ma-massing":"https://www.novacircle.com/spots/se/malmo/massingshornet-eb231e",
+"ma-couronne":"https://www.couronne.se/",
+"ma-ginbaren":"https://nightlife.se/stad/malmo/",
+"ma-melloyello":"https://www.melloyello.se/",
+"ma-interpool":"https://www.interpoolmalmo.com/",
+"ma-familypub":"https://familypub.se/",
+"ma-kiosko":"https://barkiosko.se",
+"ma-mrsbrown":"https://www.mrsbrown.se/",
+"ma-shotluckan":"https://shotluckan.se/malmo/",
+"ma-mist":"https://www.mistcocktails.se/",
+"ma-ola":"https://www.falstaff.com/nordics/news/malmoe-gets-its-first-portuguese-inspired-bar-with-ola",
+"ma-gaji":"https://www.falstaff.com/en/bars/gaji",
+"ma-grand":"https://malmocity.se/en/nattklubbar-barer-i-malmo/"};
 window.LISTED={
 };
 window.SHUT={
@@ -235,7 +281,19 @@ window.STEMNING={
 "ma-massing":"~Alle på Backarna har vært her.",
 "ma-rocketbrew":"~Industri ute, ferskt øl inne.",
 "ma-southplains":"~Verdt sykkelturen.",
-"ma-olearysma":"~Kamp, kjegler og kyllingvinger."};
+"ma-olearysma":"~Kamp, kjegler og kyllingvinger.",
+"ma-couronne":"~Grei pub midt mellom sentrum og Möllan.",
+"ma-ginbaren":"~Den rolige naboen til en irsk pub.",
+"ma-melloyello":"~Sitt ute, se på torget, bestill én til.",
+"ma-interpool":"~Taperen betaler neste runde.",
+"ma-familypub":"~Uten fiksfakseri og med rimelig øl.",
+"ma-kiosko":"~Små fat, små glass og en lang kveld.",
+"ma-mrsbrown":"~Rolig start på kvelden, med noe godt i glasset.",
+"ma-shotluckan":"~Ikke stedet for én rolig. Drikk vann innimellom.",
+"ma-mist":"~Helt ny, så du kan si at du var der først.",
+"ma-ola":"~Kald øl, sjømat og litt Lisboa.",
+"ma-gaji":"~Drinker du ikke klarer å lage hjemme.",
+"ma-grand":"~Middag, drinker og dansegulv under samme tak."};
 window.EVENTS=[
 ["2027-01-23","22:00","ma-planb","Nostalgiklubben","https://www.spelning.se/malmo/plan-b"],
 ["2027-01-29","","ma-slagthuset","Björnstammen","https://www.mynewsdesk.com/se/kulturbolaget/pressreleases/den-svenska-bjoernstammen-aatervaender-till-scenen-besoeker-malmoe-med-regnturne-3446372"],
@@ -267,3 +325,4 @@ window.QUIZ=[
 {"d":1,"t":"19.00","s":"Trivia Tuesday på engelsk","k":"allmenn","u":"https://nomo.substack.com/","id":"ma-taphouse","en":1},
 {"d":2,"t":"","s":"Pubquiz","k":"allmenn","u":"https://www.arrivalguides.com/en/Travelguide/MALMO/barsandnightlife/pickwick-pub-12803","id":"ma-pickwick","m":"Sjekk tiden med puben."},
 {"d":3,"t":"","s":"Pubquiz","k":"allmenn","u":"https://www.arrivalguides.com/en/Travelguide/Malmo/barsandnightlife/fagans-12804","id":"ma-fagans","m":"Sjekk tiden med puben."}];
+window.NY27=1;

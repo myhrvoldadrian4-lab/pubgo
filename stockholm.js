@@ -1,5 +1,5 @@
-// Barer i Stockholm. Samme oppsett som bars.js.
-window.BY={"sel":"st-tjoget","TOUR":[["Gamla stan i kveldslys","Tre steder i de trangeste gatene.",["st-corner","st-pharmarium","st-stampen"],["Date","Musikk"]],["Første date","Blomsterbutikk, cocktails og et stille hjørne.",["st-lucys","st-coquetel","st-tyge"],["Date","Vin"]],["Verdens beste","Tre barer som drar folk fra hele verden.",["st-tjoget","st-roda","st-lucys"],["Date"]],["Ølreisen på Söder","Fra lagret øl til ny øl hver uke.",["st-akkurat","st-omnihatt","st-stigbergetsfot"],["Øl","Venner"]],["Høyt over byen","Tre utsikter på én kveld.",["st-gondolen","st-himlen","st-tak"],["Date","Utenfor"]],["Quiz og pints","Steder med faste quizkvelder.",["st-kaja","st-sodershjarta","st-wirstroms"],["Venner","Øl"]],["Vikinger og kroer","Mjød, langbord og stearinlys.",["st-aifur","st-sjatte","st-galdrs"],["Venner","Øl"]],["Jazz i byen","Tre rom der bandet er tett på.",["st-fasching","st-stampen","st-nalen"],["Musikk","Date"]],["Vinkveld på Söder","Naturvin og små retter.",["st-ninja","st-folii","st-duvan"],["Vin","Date"]],["Vinkveld i Vasastan","Små glass i rolige gater.",["st-savant","st-grus","st-ambar"],["Vin","Date"]],["Stureplan til sent","Østers først, kø etterpå.",["st-sturehof","st-riche","st-spybar"],["Venner"]],["Konsertkveld i Hornstull","Mat, band og et glass til.",["st-hornhuset","st-debaser","st-tjoget"],["Musikk","Venner"]],["Billig på Söder","For studenter og andre med vett.",["st-carmen","st-kellysst","st-centralbar"],["Øl","Venner"]],["Gamle travere","Fire hundreår med øl og snaps.",["st-freden","st-zumfranz","st-tennstopet"],["Øl"]],["Pubrunden i Vasastan","Whisky, pølse og britisk pai.",["st-manmoon","st-bierhaus","st-churchill"],["Øl","Venner"]],["Syng og dans","Karaoke først, dansegulv etterpå.",["st-haketkaraoke","st-marielaveau","st-bonden"],["Venner","Musikk"]],["Sommer i Stockholm","Ute, ved vannet og på taket.",["st-orangeriet","st-undersst","st-boulebartanto"],["Utenfor","Vin"]],["Tiki og film","Rare kopper og gammel musikk.",["st-tiki","st-erlands","st-kappast"],["Venner","Date"]]],"PAGES":[["cocktails","Cocktailbarer","Fra Gamla stan til Stureplan.","Cocktail","",2],["livemusikk","Livemusikk","Konserter, jazz og band på pub.","Musikk","",11],["jazz","Jazz","Steder der jazzen bor.","Jazz","",7],["gamla-stan","Barer i Gamla stan","Kjellere, kroer og puber i de smale gatene.","","Gamla stan",0],["sodermalm","Barer på Södermalm","Byens tetteste barstrøk.","","Södermalm",3],["vin","Vinbarer","Naturvin, klassikere og folk som kan forklare.","Vin","",8],["utsikt","Barer med utsikt","Tak, terrasser og tårn.","Utsikt","",4],["historiske-barer","Historiske barer","Steder med lang fartstid.","Historisk","",13],["dans","Steder å danse","For deg som ikke skal hjem ennå.","Dans","",15],["spill","Barer med spill","Boule, quiz, karaoke og konsoll.","Spill","",5],["uteservering","Sitte ute","Bakgårder, kaier og tak. Mange har åpent ute bare om sommeren.","Ute","",16],["rock-og-metal","Rock","Rockebarer og konserter.","Rock","",12],["rolige-barer","Rolige barer","Her kan du høre hva de andre rundt bordet sier.","Rolig","",1],["sport","Se sport på pub","Ring gjerne og spør om de viser kampen din.","Sport","",14],["ostermalm","Barer på Östermalm","Stureplan og gatene rundt.","","Östermalm",10],["vasastan","Barer i Vasastan","Nabolagsbarer, tiki og ølhaller.","","Vasastan",9]],"FRONT":["cocktails","livemusikk","gamla-stan","sodermalm","vin","utsikt","jazz","historiske-barer"],"HURTIG":["cocktails","livemusikk","vin","utsikt","dans","spill"],"FLIS":{"kveld":"st-tjoget","quiz":"st-kaja","billig":"st-carmen","venner":"st-akkurat","barer":"st-roda","forslag":"st-lucys","live":"st-fasching","plan":"st-gondolen","runder":"st-corner","eldst":"st-freden"},"SMAK":[["En rolig kveld","Vin, god prat og lav musikk","st-ninja",["Rolig","Vin"]],["Full fest","Dansegulv og nattklubb","st-spybar",["Dans","Nattklubb","Livlig"]],["Musikk på scenen","Konserter, jazz og rock","st-fasching",["Musikk","Jazz","Rock"]],["Noe å gjøre","Spill, sport og karaoke","st-ugglan",["Spill","Sport","Karaoke"]],["Litt penere","Cocktails og utsikt","st-gondolen",["Fint","Cocktail","Utsikt"]],["Brunt og ekte","Gamle steder med øl i glasset","st-kvarnen",["Historisk","Øl","Retro"]]],"OM":["st-tjoget","st-stampen","st-akkurat"],"TUR":"Vi gikk gjennom Gamla stan sammen","HJEM":{"t":[60,0,-110],"o":[-1100,1150,1350]},"PINS":[["Kungliga slottet",18.07156,59.32697,40],["Stadshuset",18.05601,59.32728,112],["Stadsbiblioteket",18.05476,59.34335,36],["Sergels torg",18.0651,59.33255,42],["Vasamuseet",18.09137,59.32809,64],["Gröna Lund",18.09673,59.32309,84],["Globen",18.08322,59.29352,70],["Kaknästornet",18.12672,59.33488,158],["Katarinahissen",18.07255,59.31981,42],["Stadion",18.07904,59.34537,36]],"PRISTEKST":"Fra prissammenligningen Vad Kostar Ölen.","TEKST":[["#h1","Hvilke barer i Stockholm har du vært på?",""],["#kart","3D-kart over Stockholm","aria-label"],["#load","Bygger Stockholm i 3D",""],["#qin","Faste quizkvelder i Stockholm. Velg en dag og se hvem som har quiz. De fleste kommer fra Visit Stockholms quizguide fra oktober 2025, så sjekk med stedet.",""],["#bin1","Steder i Stockholm med lave priser, i svenske kroner. Prisene kan ha økt, så sjekk med stedet før du bestiller.",""],["#bin2","Kilde: <a href=\"https://vadkostarolen.se/billig-ol-stockholm\" target=\"_blank\" rel=\"noopener\">Vad Kostar Ölen</a>, hentet 26. desember 2026. Mange av stedene er også barer på kartet.",""],["#ter","Mange bygningshøyder er anslått. Bygninger og gater kommer fra Overture Maps, med data fra blant andre OpenStreetMap. Terrenget kommer fra åpne høydedata (Mapzen terrain tiles).",""]],"C":["Hele Stockholm","Gamla stan","Södermalm","Hornstull","Norrmalm","Östermalm","Vasastan","Kungsholmen"]};
+// Barer. Samme oppsett i alle byer.
+window.BY={"sel":"st-tjoget","TOUR":[["Gamla stan i kveldslys","Tre steder i de trangeste gatene.",["st-corner","st-pharmarium","st-stampen"],["Date","Musikk"]],["Første date","Blomsterbutikk, cocktails og et stille hjørne.",["st-lucys","st-coquetel","st-tyge"],["Date","Vin"]],["Verdens beste","Tre barer som drar folk fra hele verden.",["st-tjoget","st-roda","st-lucys"],["Date"]],["Ølreisen på Söder","Fra lagret øl til ny øl hver uke.",["st-akkurat","st-omnihatt","st-stigbergetsfot"],["Øl","Venner"]],["Høyt over byen","Tre utsikter på én kveld.",["st-gondolen","st-himlen","st-tak"],["Date","Utenfor"]],["Quiz og pints","Steder med faste quizkvelder.",["st-kaja","st-sodershjarta","st-wirstroms"],["Venner","Øl"]],["Vikinger og kroer","Mjød, langbord og stearinlys.",["st-aifur","st-sjatte","st-galdrs"],["Venner","Øl"]],["Jazz i byen","Tre rom der bandet er tett på.",["st-fasching","st-stampen","st-nalen"],["Musikk","Date"]],["Vinkveld på Söder","Naturvin og små retter.",["st-ninja","st-folii","st-duvan"],["Vin","Date"]],["Vinkveld i Vasastan","Små glass i rolige gater.",["st-savant","st-grus","st-ambar"],["Vin","Date"]],["Stureplan til sent","Østers først, kø etterpå.",["st-sturehof","st-riche","st-spybar"],["Venner"]],["Konsertkveld i Hornstull","Mat, band og et glass til.",["st-hornhuset","st-debaser","st-tjoget"],["Musikk","Venner"]],["Billig på Söder","For studenter og andre med vett.",["st-carmen","st-kellysst","st-centralbar"],["Øl","Venner"]],["Gamle travere","Fire hundreår med øl og snaps.",["st-freden","st-zumfranz","st-tennstopet"],["Øl"]],["Pubrunden i Vasastan","Whisky, pølse og britisk pai.",["st-manmoon","st-bierhaus","st-churchill"],["Øl","Venner"]],["Syng og dans","Karaoke først, dansegulv etterpå.",["st-haketkaraoke","st-marielaveau","st-bonden"],["Venner","Musikk"]],["Sommer i Stockholm","Ute, ved vannet og på taket.",["st-orangeriet","st-undersst","st-boulebartanto"],["Utenfor","Vin"]],["Tiki og film","Rare kopper og gammel musikk.",["st-tiki","st-erlands","st-kappast"],["Venner","Date"]]],"PAGES":[["cocktails","Cocktailbarer","Fra Gamla stan til Stureplan.","Cocktail","",2],["livemusikk","Livemusikk","Konserter, jazz og band på pub.","Musikk","",11],["jazz","Jazz","Steder der jazzen bor.","Jazz","",7],["gamla-stan","Barer i Gamla stan","Kjellere, kroer og puber i de smale gatene.","","Gamla stan",0],["sodermalm","Barer på Södermalm","Byens tetteste barstrøk.","","Södermalm",3],["vin","Vinbarer","Naturvin, klassikere og folk som kan forklare.","Vin","",8],["utsikt","Barer med utsikt","Tak, terrasser og tårn.","Utsikt","",4],["historiske-barer","Historiske barer","Steder med lang fartstid.","Historisk","",13],["dans","Steder å danse","For deg som ikke skal hjem ennå.","Dans","",15],["spill","Barer med spill","Boule, quiz, karaoke og konsoll.","Spill","",5],["uteservering","Sitte ute","Bakgårder, kaier og tak. Mange har åpent ute bare om sommeren.","Ute","",16],["rock-og-metal","Rock","Rockebarer og konserter.","Rock","",12],["rolige-barer","Rolige barer","Her kan du høre hva de andre rundt bordet sier.","Rolig","",1],["sport","Se sport på pub","Ring gjerne og spør om de viser kampen din.","Sport","",14],["ostermalm","Barer på Östermalm","Stureplan og gatene rundt.","","Östermalm",10],["vasastan","Barer i Vasastan","Nabolagsbarer, tiki og ølhaller.","","Vasastan",9]],"FRONT":["cocktails","livemusikk","gamla-stan","sodermalm","vin","utsikt","jazz","historiske-barer"],"HURTIG":["cocktails","livemusikk","vin","utsikt","dans","spill"],"FLIS":{"kveld":"st-tjoget","quiz":"st-kaja","billig":"st-carmen","venner":"st-akkurat","barer":"st-roda","forslag":"st-lucys","live":"st-fasching","plan":"st-gondolen","runder":"st-corner","eldst":"st-freden"},"SMAK":[["En rolig kveld","Vin, god prat og lav musikk","st-ninja",["Rolig","Vin"]],["Full fest","Dansegulv og nattklubb","st-spybar",["Dans","Nattklubb","Livlig"]],["Musikk på scenen","Konserter, jazz og rock","st-fasching",["Musikk","Jazz","Rock"]],["Noe å gjøre","Spill, sport og karaoke","st-ugglan",["Spill","Sport","Karaoke"]],["Litt penere","Cocktails og utsikt","st-gondolen",["Fint","Cocktail","Utsikt"]],["Brunt og ekte","Gamle steder med øl i glasset","st-kvarnen",["Historisk","Øl","Retro"]]],"OM":["st-tjoget","st-stampen","st-akkurat"],"TUR":"Vi gikk gjennom Gamla stan sammen","HJEM":{"t":[60,0,-110],"o":[-1100,1150,1350]},"PINS":[["Kungliga slottet",18.07156,59.32697,40],["Stadshuset",18.05601,59.32728,112],["Stadsbiblioteket",18.05476,59.34335,36],["Sergels torg",18.0651,59.33255,42],["Vasamuseet",18.09137,59.32809,64],["Gröna Lund",18.09673,59.32309,84],["Globen",18.08322,59.29352,70],["Kaknästornet",18.12672,59.33488,158],["Katarinahissen",18.07255,59.31981,42],["Stadion",18.07904,59.34537,36]],"PRISTEKST":"Fra prissammenligningen Vad Kostar Ölen.","TEKST":[["#h1","Hvilke barer i Stockholm har du vært på?",""],["#kart","3D-kart over Stockholm","aria-label"],["#load","Bygger Stockholm i 3D",""],["#qin","Faste quizkvelder i Stockholm. Velg en dag og se hvem som har quiz. De fleste kommer fra Visit Stockholms quizguide fra oktober 2025, så sjekk med stedet.",""],["#bin1","Steder i Stockholm med lave priser, i svenske kroner. Prisene kan ha økt, så sjekk med stedet før du bestiller.",""],["#bin2","Kilde: <a href=\"https://vadkostarolen.se/billig-ol-stockholm\" target=\"_blank\" rel=\"noopener\">Vad Kostar Ölen</a>, hentet 26. desember 2026. Mange av stedene er også barer på kartet.",""],["#ter","Mange bygningshøyder er anslått. Bygninger og gater kommer fra Overture Maps, med data fra blant andre OpenStreetMap. Terrenget kommer fra åpne høydedata (Mapzen terrain tiles).",""]],"C":["Hele Stockholm","Gamla stan","Södermalm","Hornstull","Norrmalm","Östermalm","Vasastan","Kungsholmen","Slakthusområdet"]};
 window.BARS=[
 ["st-freden","Den Gyldene Freden","Gamla stan","Österlånggatan 51","Vin","Kjellerrestaurant fra 1722, eid av Svenska Akademien. Akademiet har fast bord her.","Fint Historisk Rolig",18.07375,59.32315],
 ["st-zumfranz","Zum Franziskaner","Gamla stan","Skeppsbron 44","Øl","Ølhall med tysk og svensk mat. Startet i 1889 og har ligget på Skeppsbron siden 1910.","Historisk Rolig",18.0741,59.32241],
@@ -94,7 +94,27 @@ window.BARS=[
 ["st-orangeriet","Orangeriet","Kungsholmen","Norr Mälarstrand 464","Cocktail","Cocktailbar og uteservering ved vannet på Kungsholmen.","Ute Fint Utsikt",18.04373,59.32654],
 ["st-brewdogst","BrewDog Kungsholmen","Kungsholmen","Sankt Eriksgatan 56","Øl","Baren til det skotske bryggeriet BrewDog.","Livlig",18.03415,59.33627],
 ["st-copperfields","Copperfields","Kungsholmen","Sankt Eriksgatan 36","Øl","Pub ved Fridhemsplan.","Rolig Sport",18.03243,59.33383],
-["st-tudor","The Tudor Arms","Östermalm","Grevgatan 31","Øl","Britisk pub fra 1969, kjent som Stockholms eldste engelske pub.","Historisk Rolig",18.08542,59.33497]];
+["st-tudor","The Tudor Arms","Östermalm","Grevgatan 31","Øl","Britisk pub fra 1969, kjent som Stockholms eldste engelske pub.","Historisk Rolig",18.08542,59.33497],
+["st-schmaltz","Schmaltz Bar & Delicatessen","Östermalm","Nybrogatan 19","Vin","Bar og delikatesse i Nybrogatan.","Fint Livlig",18.07755,59.33511],
+["st-sperling","Sperling & Co","Östermalm","Sturegatan 6","Cocktail","Cocktailbar ved Stureplan, åpen fra klokka 16.","Fint Livlig",18.07354,59.3367],
+["st-harvesthome","Harvest Home","Södermalm","Bondegatan 50","Øl","Pub i Bondegatan, åpen til ett hver kveld.","Livlig Retro",18.08391,59.31342],
+["st-bleck","Bleck","Södermalm","Katarina Bangata 68","Vin","Vin og mat i Katarina Bangata. Tidene følger sesongen.","Ute Livlig",18.08585,59.30938],
+["st-bareuropa","Bar Europa","Hornstull","Bysistorget 6","Vin","Vinbar på Bysistorget.","Rolig",18.05583,59.3184],
+["st-omaka","Omaka Ölbar","Södermalm","Nytorget 13","Øl","Ølbar ved Nytorget, åpnet i mars 2026.","Livlig",18.08531,59.31144],
+["st-kabinett","Bar Kabinett","Östermalm","Grev Turegatan 30","Cocktail","Cocktailbar i lokalene til A Bar Called Gemma, åpnet i august 2026.","Fint",18.07711,59.33704],
+["st-gat","G.A.T.","Norrmalm","Gustav Adolfs torg 16","Cocktail","Bistro med cocktailbar i Davidsonska huset, åpnet i 2026.","Fint Livlig",18.06906,59.32953],
+["st-dopp","Dopp","Östermalm","Sturegatan 19","Cocktail","Cocktailbar som tar over bakeriet når kafeen stenger.","Rolig",18.07707,59.34177],
+["st-jokesaside","Jokes Aside","Norrmalm","Regeringsgatan 52","Cocktail","Cocktailbar fra grunnleggeren av A Bar Called Gemma.","Livlig",18.06792,59.33488],
+["st-lehibou","Le Hibou","Norrmalm","Arsenalsgatan 6","Cocktail","Cocktailbar i Bank Hotel.","Fint Utsikt",18.0747,59.33137],
+["st-stjartilleriet","Stjärtilleriet","Östermalm","Artillerigatan 13","Cocktail","Cocktailbar i Artillerigatan.","Livlig",18.08122,59.33452],
+["st-surfers","Surfers","Norrmalm","Norrlandsgatan 24","Cocktail","Restaurant og bar med tropiske drinker.","Livlig",18.07114,59.33577],
+["st-slussporten","Slussporten","Gamla stan","Slussplan 8","Cocktail","Cocktailbar ved Slussen.","Fint",18.07366,59.32205],
+["st-americain","Americain","Norrmalm","Hötorget 13-15","Cocktail","Cocktailbar ved Hötorget.","Fint Livlig",18.06141,59.33487],
+["st-fallan","Fållan","Slakthusområdet","Hallgränd 19","Musikk","Konsertscene og nattklubb i Slakthusområdet.","Dans Musikk Livlig",18.07779,59.29294],
+["st-slakthuset","Slakthuset","Slakthusområdet","Slakthusgatan 6","Nattklubb","Nattklubb i et gammelt slakteri, mest elektronisk musikk.","Dans Livlig",18.07947,59.29169],
+["st-tradgarden","Trädgården og Under Bron","Södermalm","Hammarby Slussväg 2","Nattklubb","Utendørs sommerklubb under Skanstullsbron, og klubb inne om vinteren.","Ute Dans Livlig",18.07807,59.3045],
+["st-paradiso","Paradiso","Södermalm","Timmermansgatan 24","Cocktail","Cocktailbar på Södermalm fra folkene bak Tjoget.","Livlig",18.06028,59.3175],
+["st-flyinghorse","The Flying Horse","Vasastan","Odengatan 44","Øl","Pub i Odengatan som viser kamper.","Sport Livlig",18.05694,59.34459]];
 window.HISTORY={
 "st-freden":["Den Gyldene Freden åpnet i 1722. Kunstneren Anders Zorn kjøpte huset rundt 1919, og det gikk videre til Svenska Akademien, som deler ut Nobelprisen i litteratur.","Wikipedia","https://en.wikipedia.org/wiki/Den_gyldene_freden"],
 "st-zumfranz":["Åpnet i 1889 og er en av Stockholms eldste restauranter. Den har ligget på Skeppsbron siden 1910.","Visit Stockholm","https://www.visitstockholm.com/o/zum-franziskaner/"],
@@ -117,7 +137,9 @@ window.WEB={
 "st-debaser":"https://debaser.se/",
 "st-sodrateatern":"https://sodrateatern.com/",
 "st-bishopb":"https://www.bishopsarms.com/",
-"st-bishopgs":"https://www.bishopsarms.com/"};
+"st-bishopgs":"https://www.bishopsarms.com/",
+"st-kabinett":"https://barkabinett.se/",
+"st-flyinghorse":"https://flyinghorse.se/kontakt"};
 window.PHOTOS={
 };
 window.YEAR={
@@ -132,7 +154,11 @@ window.YEAR={
 "st-roda":2021,
 "st-herno":2021,
 "st-stigbergetsfot":2020,
-"st-richefenix":2022};
+"st-richefenix":2022,
+"st-omaka":2026,
+"st-kabinett":2026,
+"st-gat":2026,
+"st-dopp":2026};
 window.AGE={
 "st-fasching":[20,"20 år på nattklubben.","arrivalguides.com","https://www.arrivalguides.com/en/Travelguide/STOCKHOLM/barsandnightlife/fasching-131063"]};
 window.WARN={
@@ -142,7 +168,10 @@ window.WARN={
 "st-boulebartanto":"Åpent bare om sommeren.",
 "st-kaja":"Visit Stockholm oppgir både tirsdag og torsdag som quizkveld. Sjekk med baren.",
 "st-folii":"Sjekk åpningstidene før du drar.",
-"st-debaser":"Aldersgrense og åpningstid følger arrangementet."};
+"st-debaser":"Aldersgrense og åpningstid følger arrangementet.",
+"st-tradgarden":"Trädgården er åpen bare om sommeren. Sjekk programmet for Under Bron resten av året.",
+"st-fallan":"Åpent når det er arrangement. Sjekk programmet.",
+"st-gemma":"A Bar Called Gemma stengte i mars 2026. Bar Kabinett har overtatt lokalene."};
 window.HOURS={
 "st-freden":[[[720,1380],[720,1380],[720,1380],[720,1380],[720,60],[720,60],"-"],"https://www.novacircle.com/spots/se/stockholm/den-gyldene-freden-a4c1ff",""],
 "st-zumfranz":[[[960,1380],[960,0],[960,0],[960,0],[900,0],[900,0],[900,1380]],"https://www.novacircle.com/spots/se/stockholm/zum-franziskaner-34dcde",""],
@@ -177,7 +206,6 @@ window.HOURS={
 "st-sturehof":[[[690,120],[690,120],[690,120],[690,120],[690,120],[690,120],[720,120]],"https://www.novacircle.com/spots/se/stockholm/sturehof-764c34",""],
 "st-lucys":[["-",[1020,60],[1020,60],[1020,60],[1020,60],[1020,60],[1020,60]],"https://www.novacircle.com/spots/se/stockholm/lucys-flower-shop-3fcf61",""],
 "st-sturecomp":[["-","-","-",[1320,180],[1320,180],[1320,180],"-"],"https://www.arrivalguides.com/en/Travelguide/STOCKHOLM/barsandnightlife/sturecompagniet-82161",""],
-"st-gemma":[[[900,30],[900,30],[900,30],[900,30],[900,30],[900,30],"-"],"https://www.novacircle.com/spots/se/stockholm/a-bar-called-gemma-f0cbb2",""],
 "st-tyge":[[[960,60],[960,60],[960,60],[960,60],[960,60],[960,60],[960,1380]],"https://www.novacircle.com/spots/se/stockholm/tyge-sessil-f394d5",""],
 "st-tennstopet":[[[690,1380],[690,1380],[690,0],[690,0],[690,60],[720,60],[720,1380]],"https://www.timeout.com/sv/stockholm/barer-och-pubar/stockholms-basta-barer",""],
 "st-manmoon":[[[660,1380],[660,0],[660,0],[660,0],[660,60],[720,60],"-"],"https://www.novacircle.com/spots/se/stockholm/man-in-the-moon-05e085",""],
@@ -185,7 +213,13 @@ window.HOURS={
 "st-bierhaus":[[[900,1380],[900,1380],[900,60],[900,60],[900,60],[900,60],"-"],"https://www.novacircle.com/spots/se/stockholm/bierhaus-864ca3",""],
 "st-grus":[[[960,1380],[960,1380],[960,1380],[960,1380],[960,60],[960,60],"-"],"https://www.novacircle.com/spots/se/stockholm/grus-grus-aa5f85",""],
 "st-tiki":[["-",[1080,60],[1080,60],[1080,60],[960,60],[960,60],"-"],"https://www.novacircle.com/spots/se/stockholm/tiki-room-69c7d0",""],
-"st-tudor":[[[960,1320],[960,1320],[960,1380],[960,1380],[900,1380],[780,1380],[780,1200]],"https://www.novacircle.com/spots/se/stockholm/tudor-arms-39e2a8",""]};
+"st-tudor":[[[960,1320],[960,1320],[960,1380],[960,1380],[900,1380],[780,1380],[780,1200]],"https://www.novacircle.com/spots/se/stockholm/tudor-arms-39e2a8",""],
+"st-schmaltz":[[[660,1380],[660,1380],[660,1380],[660,1380],[660,1380],"-","-"],"https://www.timeout.com/stockholm/bars/best-bars-in-stockholm",""],
+"st-harvesthome":[[[960,60],[960,60],[960,60],[960,60],[960,60],[960,60],[960,60]],"https://www.timeout.com/stockholm/bars/best-bars-in-stockholm",""],
+"st-bareuropa":[["-",[960,1380],[960,1380],[960,1380],[960,60],[840,60],"-"],"https://www.timeout.com/stockholm/bars/best-bars-in-stockholm",""],
+"st-kabinett":[["-",[960,30],[960,30],[960,30],[960,30],[960,30],"-"],"https://barkabinett.se/",""],
+"st-slakthuset":[["-","-","-","-",[1320,180],[1320,180],"-"],"https://www.visitstockholm.com/eat-drink/nightlife/clubbing-in-stockholm-a-primer/",""],
+"st-flyinghorse":[[[660,60],[660,60],[660,60],[660,60],[660,180],[660,180],[660,60]],"https://flyinghorse.se/kontakt",""]};
 window.SEEN={
 "st-freden":"https://www.novacircle.com/spots/se/stockholm/den-gyldene-freden-a4c1ff",
 "st-zumfranz":"https://www.novacircle.com/spots/se/stockholm/zum-franziskaner-34dcde",
@@ -263,11 +297,31 @@ window.SEEN={
 "st-retrost":"https://www.visitstockholm.com/o/retro-bar-sveavagen/",
 "st-lemon":"https://www.visitstockholm.com/o/lemon-bar/",
 "st-orangeriet":"https://www.visitstockholm.com/o/orangeriet/",
-"st-tudor":"https://www.novacircle.com/spots/se/stockholm/tudor-arms-39e2a8"};
+"st-tudor":"https://www.novacircle.com/spots/se/stockholm/tudor-arms-39e2a8",
+"st-schmaltz":"https://www.timeout.com/stockholm/bars/best-bars-in-stockholm",
+"st-sperling":"https://www.timeout.com/stockholm/bars/best-bars-in-stockholm",
+"st-harvesthome":"https://www.timeout.com/stockholm/bars/best-bars-in-stockholm",
+"st-bleck":"https://www.timeout.com/stockholm/bars/best-bars-in-stockholm",
+"st-bareuropa":"https://www.timeout.com/stockholm/bars/best-bars-in-stockholm",
+"st-omaka":"https://www.timeout.com/stockholm/bars/best-bars-in-stockholm",
+"st-kabinett":"https://barkabinett.se/",
+"st-gat":"https://www.timeout.com/stockholm/news/heres-where-to-find-stockholms-best-drinks-according-to-the-bar-industry-itself-121026",
+"st-dopp":"https://www.timeout.com/stockholm/news/heres-where-to-find-stockholms-best-drinks-according-to-the-bar-industry-itself-121026",
+"st-jokesaside":"https://www.timeout.com/stockholm/news/heres-where-to-find-stockholms-best-drinks-according-to-the-bar-industry-itself-121026",
+"st-lehibou":"https://www.visitstockholm.com/eat-drink/nightlife/creative-cocktail-bars/",
+"st-stjartilleriet":"https://www.visitstockholm.com/eat-drink/nightlife/creative-cocktail-bars/",
+"st-surfers":"https://www.visitstockholm.com/eat-drink/nightlife/creative-cocktail-bars/",
+"st-slussporten":"https://www.visitstockholm.com/eat-drink/nightlife/creative-cocktail-bars/",
+"st-americain":"https://www.visitstockholm.com/eat-drink/nightlife/creative-cocktail-bars/",
+"st-fallan":"https://www.visitstockholm.com/eat-drink/nightlife/clubbing-in-stockholm-a-primer/",
+"st-slakthuset":"https://www.visitstockholm.com/eat-drink/nightlife/clubbing-in-stockholm-a-primer/",
+"st-tradgarden":"https://www.visitstockholm.com/eat-drink/nightlife/clubbing-in-stockholm-a-primer/",
+"st-paradiso":"https://thatsup.co.uk/stockholm/bar/paradiso",
+"st-flyinghorse":"https://flyinghorse.se/kontakt"};
 window.LISTED={
 };
 window.SHUT={
-};
+"st-gemma":"A Bar Called Gemma stengte i mars 2026. Bar Kabinett har overtatt lokalene."};
 window.FAST={
 "st-wirstroms":["Faste kvelder",[[[1,2,3,4,5],"","Livemusikk"]],"https://www.visitstockholm.com/o/wirstroms-pub/"],
 "st-galdrs":["Faste kvelder",[[[1,3],"","Magi ved bordet"]],"https://spinach.guide/venues/galdrs-krypta-234659/"],
@@ -368,7 +422,27 @@ window.STEMNING={
 "st-orangeriet":"Som en engelsk hage med isbiter.",
 "st-brewdogst":"~Mange kraner, burger og høye bord.",
 "st-copperfields":"~Britisk stil og faste gjester.",
-"st-tudor":"~Knirkende tre, pai og stamgjester med egne plasser."};
+"st-tudor":"~Knirkende tre, pai og stamgjester med egne plasser.",
+"st-schmaltz":"~Litt New York, litt Östermalm og noe salt til glasset.",
+"st-sperling":"~Pent kledd bar for etter jobb og før alt det andre.",
+"st-harvesthome":"~Stampub i SoFo. Du er stamgjest etter to besøk.",
+"st-bleck":"~Best når sola treffer uteplassene.",
+"st-bareuropa":"~Et lite torg, et glass vin og ingen hast.",
+"st-omaka":"~For deg som leser ølmenyen fra topp til bunn.",
+"st-kabinett":"~Liten bar med store ambisjoner i glasset.",
+"st-gat":"~New York-følelse med utsikt til Slottet på vei ut.",
+"st-dopp":"~Bakeri på dagen, bar på kvelden. Samme stoler.",
+"st-jokesaside":"~Tar drinkene på alvor og resten med et smil.",
+"st-lehibou":"~Hotellbar med både gjester og byens egne folk.",
+"st-stjartilleriet":"~Navnet er en spøk. Drinkene er det ikke.",
+"st-surfers":"~Strandhumør uten strand.",
+"st-slussporten":"~Uformelt elegant, med Slussen rett utenfor.",
+"st-americain":"~Hotellbar der halve rommet bor i byen.",
+"st-fallan":"~Konsert først, dans etterpå hvis beina vil.",
+"st-slakthuset":"~Rått, mørkt og høyt. Ta på gode sko.",
+"st-tradgarden":"~Dansegulv under en bro. Det høres rart ut til du er der.",
+"st-paradiso":"~Farger, drinker og feriehumør midt i uka.",
+"st-flyinghorse":"~Kamp på skjermen og noen å juble med."};
 window.EVENTS=[
 ["2026-12-31","","st-debaser","Nyår med Nostalgiklubben","https://debaser.se/events/nyar-med-nostalgiklubben"],
 ["2027-01-05","","st-fasching","Trettondagsbluesen, utsolgt","https://www.fasching.se/"],
@@ -435,3 +509,4 @@ window.QUIZ=[
 {"d":3,"t":"","s":"Quiz på engelsk","k":"allmenn","u":"https://www.visitstockholm.com/o/bar-kaja/","id":"st-kaja","m":"En annen side sier tirsdag klokka 19. Sjekk med baren.","en":1},
 {"d":6,"t":"17.30","s":"Pubquiz","k":"allmenn","u":"https://www.visitstockholm.com/eat-drink/nightlife/quiz-night-in-stockholm/","n":"Glada Stinsen","a":"Rosenlundsgatan 23"},
 {"d":6,"t":"18.00","s":"Pubquiz","k":"allmenn","u":"https://www.visitstockholm.com/eat-drink/nightlife/quiz-night-in-stockholm/","id":"st-bagpipers","m":"Bare i oddetallsuker."}];
+window.NY27=1;

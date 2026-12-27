@@ -1,4 +1,4 @@
-// Barer i Bergen. Samme oppsett som bars.js.
+// Barer. Samme oppsett i alle byer.
 window.BY={"sel":"bg-opera","C":["Hele Bergen","Bryggen og Torget","Vågsbunnen","Engen og Ole Bulls plass","Nygårdshøyden","Nordnes","Sandviken","Utenfor sentrum"],"TOUR":[["Vinyl og god lyd","Tre barer der musikken kommer fra plater.",["bg-vinyl","bg-apollon","bg-kennel"],["Musikk","Øl"]],["Første date i Vågsbunnen","Små steder der dere kan høre hverandre.",["bg-jest","bg-gefuhlen","bg-pergola"],["Date","Vin"]],["Spill og moro","Minigolf, dart og biljard når regnet høljer.",["bg-camping","bg-salong","bg-bar3"],["Venner"]],["Gamle Bryggen","Tre barer mellom og ved trehusene.",["bg-oconnors","bg-sjoboden","bg-baklommen"],["Øl","Venner"]],["Cocktails i Vågsbunnen","Fire cocktailbarer i gangavstand.",["bg-darkstormy","bg-magda","bg-lastmonkey","bg-nostressbg"],["Vin","Venner"]],["Puber i Vaskerelven","Tre ølsteder nesten vegg i vegg.",["bg-pingvinen","bg-hector","bg-kraaken"],["Øl","Venner"]],["Rock i Bergen","Metal, rock og byens kjente rockeklubb.",["bg-hellion","bg-legal","bg-garage"],["Musikk","Øl"]],["Studentrunden","Tre studentbarer på Høyden. Sjekk at de er åpne.",["bg-adfontes","bg-diskuterbar","bg-kvarteret"],["Øl","Venner"]],["Vinkveld ved Korskirken","Kjeller, 1600-tallshus og osteria.",["bg-dyvekes","bg-pergola","bg-villani"],["Date","Vin"]],["Karaokekveld","Eget rom først, så hele baren.",["bg-syngbg","bg-duo","bg-camping"],["Venner","Musikk"]],["Klubbkveld på Engen","Bar først, dansegulv etterpå.",["bg-eden","bg-rebel","bg-vaskeriet"],["Musikk","Venner"]],["Live på Torget","Pianobar, country og pub med band.",["bg-pianoclub","bg-jacks","bg-felix"],["Musikk","Øl"]],["Kampdag","Tre puber med mange skjermer.",["bg-fotballpuben","bg-scruffy","bg-metz"],["Venner","Øl"]],["Norsk i glasset","Sider fra Hardanger, norsk øl og husmannskost.",["bg-siderbar","bg-pingvinen","bg-henrik"],["Øl","Date"]],["Rolig øl på Engen","Barer der praten er viktigst.",["bg-henrik","bg-baran","bg-hem"],["Øl","Date"]],["Fint i glasset","Whisky, cocktails og balkong.",["bg-amundsen","bg-elven","bg-bellanotte"],["Date","Vin"]],["Kaigaten og jazz","Vin, jazz og litt dans.",["bg-vinbaren","bg-sanaa","bg-tempo"],["Musikk","Vin"]],["Nordnes rundt","Fra piratkjeller til lampebar.",["bg-opplett","bg-maelstrom","bg-lampemannen"],["Venner","Vin","Utenfor"]],["Sandviken","Folkebad og naturvin et stykke fra sentrum.",["bg-wiesener","bg-falske"],["Øl","Vin","Utenfor"]],["Utsikt over Vågen","Se havna fra tre kanter.",["bg-statsraaden","bg-bryggeriet","bg-biblioteket"],["Date","Venner"]],["Klassikerne","Tre steder de fleste bergensere har et forhold til.",["bg-opera","bg-skipperstuen","bg-hulen"],["Venner","Musikk"]],["Nygårdsgaten","Bar med småretter, skjult vinbar og plater.",["bg-nedre","bg-hemmelig","bg-apollon"],["Vin","Date"]]],"PAGES":[["livemusikk","Livemusikk","Barer og scener der musikken er grunnen til å gå dit.","Musikk","",11],["pa-bryggen","Barer på Bryggen og Torget","Trehus, fjord og folk på alle kanter.","","Bryggen og Torget",3],["nattklubber","Nattklubber","For deg som vil være ute til det stenger. Sjekk aldersgrensen før du går.","Nattklubb","",10],["spill","Barer med spill","Minigolf, dart, biljard, shuffleboard og brettspill.","Spill","",2],["vin","Vinbarer","Fra Hardangersider til baskiske småretter.","Vin","",8],["sport","Se sport på pub","Puber som viser kampene. Ring gjerne og spør om de viser din.","Sport","",12],["karaoke","Karaoke","Syng for hele baren, eller lei et eget rom.","Karaoke","",9],["historiske-barer","Historiske barer","Steder i gamle bygg eller med en lang historie bak seg.","Historisk","",20],["rock-og-metal","Rock og metal","Høy lyd og barer med rock på anlegget.","Rock","",6],["dans","Steder å danse","Dansegulv, fra tedans til klubb.","Dans","",10],["cocktails-i-vagsbunnen","Cocktails i Vågsbunnen","Cocktailbarer rundt Kong Oscars gate og Skostredet.","Cocktail","Vågsbunnen",4],["fint-i-glasset","Fint i glasset","Hotellbarer og andre steder å pynte seg litt.","Fint","",15],["utsikt","Barer med utsikt","Med Vågen eller byen foran deg.","Utsikt","",19],["uteservering","Sitte ute","Uteplasser for de dagene det er opphold. Mange holder stengt ute om vinteren.","Ute","",-1],["rolige-barer","Rolige barer","Her kan du høre hva de andre rundt bordet sier.","Rolig","",14],["retro","Retro og vinyl","Plater, lamper og gamle trikker.","Retro","",0],["vagsbunnen","Barer i Vågsbunnen","Skostredet, Kong Oscars gate og smugene rundt.","","Vågsbunnen",1],["engen","Barer ved Engen og Ole Bulls plass","Vaskerelven, Engen og gatene ved teateret.","","Engen og Ole Bulls plass",5],["hoyden","Barer på Nygårdshøyden","Studentbarer, platebarer og rock.","","Nygårdshøyden",7]],"FRONT":["livemusikk","pa-bryggen","nattklubber","spill","sport","vin","uteservering","historiske-barer"],"FLIS":{"kveld":"bg-darkstormy","quiz":"bg-opera","billig":"bg-folk","venner":"bg-kvarteret","barer":"bg-pingvinen","forslag":"bg-magda","live":"bg-felle","plan":"bg-sjoboden","runder":"bg-oconnors","eldst":"bg-dyvekes"},"SMAK":[["En rolig kveld","Vin, god prat og lav musikk","bg-pergola",["Rolig","Vin"]],["Full fest","Dansegulv og nattklubb","bg-vaskeriet",["Dans","Nattklubb","Livlig"]],["Musikk på scenen","Konserter, jazz og rock","bg-hulen",["Musikk","Jazz","Rock"]],["Noe å gjøre","Spill, sport og karaoke","bg-camping",["Spill","Sport","Karaoke"]],["Litt penere","Hotellbarer, cocktails og utsikt","bg-amundsen",["Fint","Cocktail","Utsikt"]],["Brunt og ekte","Gamle steder med øl i glasset","bg-skipperstuen",["Historisk","Øl","Retro"]]],"OM":["bg-hulen","bg-opera","bg-sjoboden"],"TUR":"Vi tok Bybanen eller Fløibanen sammen","HURTIG":["livemusikk","nattklubber","karaoke","spill","vin","sport"],"PINS":[["Bryggen",5.3237,60.3975,26],["Fløyen",5.3428,60.3943,30],["Håkonshallen",5.3179,60.3997,34],["Ulriken",5.387,60.3775,60],["Brann stadion",5.3575,60.3669,34],["Grieghallen",5.3281,60.3887,34],["Den Nationale Scene",5.32,60.3925,34],["Johanneskirken",5.3202,60.3889,64],["Torget",5.3252,60.3948,14],["Domkirken",5.331,60.3937,50],["Nordnes",5.301,60.3985,20],["Sandviken",5.3225,60.408,24]],"TEKST":[["#h1","Hvilke barer i Bergen har du vært på?",""],["#kart","3D-kart over Bergen","aria-label"],["#load","Bygger Bergen i 3D",""],["#qin","Faste quizkvelder i Bergen. Velg en dag og se hvem som har quiz. De fleste kommer fra lista til Norges Quizforbund, sist oppdatert 22. september 2026.",""],["#bin1","Steder i Bergen med lave priser. Prisene er meldt inn av folk på Barpris og kan ha økt, så sjekk med stedet før du bestiller.",""],["#bin2","Kilde: <a href=\"https://www.barpris.no/bergen\" target=\"_blank\" rel=\"noopener\">Barpris</a>, hentet 26. desember 2026. Mange av stedene er også barer på kartet.",""],["#ter","Noen bygningshøyder er anslått. Terrenget er ekte og kommer fra åpne høydedata (Mapzen terrain tiles, med data fra blant andre Kartverket og NASA).",""]]};
 window.BARS=[
 ["bg-folk","Folk og Røvere","Vågsbunnen","Sparebanksgaten 4","Øl","Pub med stort og spennende ølutvalg og folk i alle aldre.","Livlig",5.32797,60.39431],
@@ -120,7 +120,12 @@ window.BARS=[
 ["bg-havenbg","Haven","Engen og Ole Bulls plass","Øvre Ole Bulls plass 6","Cocktail","Bar med stor, oppvarmet uteplass ved Den Nationale Scene, og DJ de fleste kvelder.","Ute Livlig Dans",5.32132,60.39209],
 ["bg-bacchus","Bacchus Vinhus","Bryggen og Torget","Øvregaten 14","Vin","Vinbar i Øvregaten, rett bak Bryggen.","Rolig Historisk",5.32594,60.39737],
 ["bg-noestebo","Nøsteboden","Nordnes","Nøstegaten 42","Musikk","Musikkpub på Nøstet med band og tributekvelder.","Musikk Livlig",5.31525,60.39266],
-["bg-wavebar","Wave Fun Pub","Bryggen og Torget","Torget 2","Øl","Pub på Zachariasbryggen med egen GirlzQuiz på mandager.","Livlig",5.32538,60.39518]];
+["bg-wavebar","Wave Fun Pub","Bryggen og Torget","Torget 2","Øl","Pub på Zachariasbryggen med egen GirlzQuiz på mandager.","Livlig",5.32538,60.39518],
+["bg-bellini","Bar Bellini","Engen og Ole Bulls plass","Øvre Ole Bulls plass 1","Vin","Vinbar ved Ole Bulls plass, åpen fra klokka 14 hver dag.","Fint Rolig",5.32265,60.3922],
+["bg-schmidt","Frk. Schmidt","Engen og Ole Bulls plass","Vaskerelven 14","Øl","Gastropub i Vaskerelven.","Livlig",5.32198,60.39115],
+["bg-okidoki","Okidoki","Nygårdshøyden","Nygårdsgaten 29","Cocktail","Bar med gatemat i Nygårdsgaten.","Livlig",5.3281,60.38792],
+["bg-kniksen","Kniksen Sportsbar","Utenfor sentrum","Folke Bernadottes vei 52","Øl","Sportsbar på Oasen i Fyllingsdalen. Kåret til årets sportsbar i 2025.","Sport Musikk Livlig",5.28889,60.35043],
+["bg-klubbennhh","Klubben NHH","Sandviken","Helleveien 30","Øl","Studentbaren i kjelleren på NHH.","Livlig",5.30242,60.42293]];
 window.HISTORY={
 "bg-hulen":["Hulen ligger i et tidligere tilfluktsrom i fjellet under Nygårdshøyden. Studentene bygde det om, og stedet åpnet 17. mai 1969. Det regnes som Nord-Europas eldste rockeklubb og rommer 320 personer. Motorpsycho, Thurston Moore og Lykke Li er blant dem som har spilt her.","Wikipedia","https://no.wikipedia.org/wiki/Hulen","Visit Bergen","https://en.visitbergen.com/food-and-drink/hulen-bergen-p7139473"],
 "bg-opera":["Café Opera åpnet i 1985, og skriver selv at det var her cappuccinoen først kom til Bergen. Siden 90-tallet har stedet også vært kjent for klubbkveldene sine.","Falstaff","https://www.falstaff.com/en/cafes/cafe-opera","Visit Bergen","https://en.visitbergen.com/food-and-drink/cafe-opera-p6214833"],
@@ -154,7 +159,10 @@ window.WEB={
 "bg-verftet":"https://usf.no/",
 "bg-apollon":"https://www.apollon.no/",
 "bg-oconnors":"https://www.oconnors.no/bergen",
-"bg-magda":"https://www.magdabar.no/"};
+"bg-magda":"https://www.magdabar.no/",
+"bg-bellini":"http://www.barbellini.no/",
+"bg-schmidt":"https://www.frkschmidt.no/",
+"bg-kniksen":"https://kniksensportsbar.no/"};
 window.PHOTOS={
 };
 window.YEAR={
@@ -323,7 +331,9 @@ window.HOURS={
 "bg-kronbar":[["-","-",[660,900],"-",[660,900],"-","-"],"https://www.studybergen.com/guide-to-bergen/eat-og-drink/going-out-for-a-drink","Kveldsåpent bare når det er arrangement."],
 "bg-kurerbar":[["-","-","-",[1140,0],[1140,0],"-","-"],"https://www.studybergen.com/guide-to-bergen/eat-og-drink/going-out-for-a-drink",""],
 "bg-rederiet":[["-","-","-",[1080,null],"-","-","-"],"https://www.studybergen.com/guide-to-bergen/eat-og-drink/going-out-for-a-drink",""],
-"bg-programmerbar":[["-","-","-","-",[960,null],"-","-"],"https://www.studybergen.com/guide-to-bergen/eat-og-drink/going-out-for-a-drink",""]};
+"bg-programmerbar":[["-","-","-","-",[960,null],"-","-"],"https://www.studybergen.com/guide-to-bergen/eat-og-drink/going-out-for-a-drink",""],
+"bg-kniksen":[[[720,0],[720,0],[720,0],[720,0],[720,150],[720,150],[780,0]],"https://kniksensportsbar.no/",""],
+"bg-klubbennhh":[[[960,1200],[960,1200],[960,1200],[960,1200],[960,1200],"-","-"],"https://www.utdanningibergen.no/studiebyen-bergen/kafe-og-uteliv/utesteder-og-barer",""]};
 window.SEEN={
 "bg-folk":"https://www.studybergen.com/guide-to-bergen/eat-og-drink/going-out-for-a-drink",
 "bg-privaten":"https://www.studybergen.com/guide-to-bergen/eat-og-drink/going-out-for-a-drink",
@@ -443,7 +453,12 @@ window.SEEN={
 "bg-havenbg":"https://www.debergenske.no/en/norway-bergen/bars",
 "bg-bacchus":"https://www.barpris.no/bergen",
 "bg-noestebo":"https://en.visitbergen.com/whats-on/concerts",
-"bg-wavebar":"https://www.barpris.no/bergen"};
+"bg-wavebar":"https://www.barpris.no/bergen",
+"bg-bellini":"http://www.barbellini.no/",
+"bg-schmidt":"https://www.frkschmidt.no/",
+"bg-okidoki":"https://www.falstaff.com/nordics/streetfood/okidoki",
+"bg-kniksen":"https://kniksensportsbar.no/",
+"bg-klubbennhh":"https://www.utdanningibergen.no/studiebyen-bergen/kafe-og-uteliv/utesteder-og-barer"};
 window.LISTED={
 };
 window.SHUT={
@@ -581,7 +596,12 @@ window.STEMNING={
 "bg-havenbg":"Ungt og trendy. Fra kaffe i sola til dans under varmelampene.",
 "bg-bacchus":"~Lite og stille i en av byens eldste gater.",
 "bg-noestebo":"~Folkelig og høylytt. Her synger man med.",
-"bg-wavebar":"~Lett, lyst og sosialt ved kaikanten."};
+"bg-wavebar":"~Lett, lyst og sosialt ved kaikanten.",
+"bg-bellini":"~Et glass i vinduet mens byen går forbi.",
+"bg-schmidt":"~Kom for maten og bli sittende for ølet.",
+"bg-okidoki":"~Uhøytidelig, med noe godt å spise til drinken.",
+"bg-kniksen":"~Kom tidlig når Brann spiller. Du blir ikke alene.",
+"bg-klubbennhh":"~Studentpriser og folk som snakker om eksamen, eller prøver å la være."};
 window.EVENTS=[
 ["2026-12-26","16:00","bg-biblioteket","Jazzpotet: Michael Barnes, juleøkt","https://en.visitbergen.com/whats-on/jazzpotet-michael-barnes-christmas-holiday-session-p8726123"],
 ["2026-12-26","21:00","bg-noestebo","Creedence Christmas Forever","https://en.visitbergen.com/whats-on/creedence-christmas-forever-p8709773"],
@@ -674,3 +694,4 @@ window.QUIZ=[
 {"d":6,"t":"18.30","s":"Allmennquiz","k":"allmenn","u":"https://www.norgesquizforbund.no/arrangementer/finn-din-pubquiz/","id":"bg-kraaken"},
 {"d":6,"t":"19.00","s":"Allmennquiz","k":"allmenn","u":"https://www.norgesquizforbund.no/arrangementer/finn-din-pubquiz/","id":"bg-verden"},
 {"d":6,"t":"20.00","s":"Allmennquiz","k":"allmenn","u":"https://www.norgesquizforbund.no/arrangementer/finn-din-pubquiz/","id":"bg-hector"}];
+window.NY27=1;

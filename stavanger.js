@@ -1,4 +1,4 @@
-// Barer i Stavanger. Samme oppsett som bars.js.
+// Barer. Samme oppsett i alle byer.
 window.BY={"sel":"sv-cardinal","TOUR":[["Fargegaten på en kveld","Tre steder i Norges mest fargerike gate.",["sv-hanekam","sv-bokerborst","sv-paakornet"],["Venner","Øl"]],["Første date","Bøker, vin og et rolig hjørne.",["sv-bokerborst","sv-norvald","sv-frokenpil"],["Date","Vin"]],["Rundt Vågen","Fra ølmenyen på Cardinal til takterrassen.",["sv-cardinal","sv-hansen","sv-tomlello"],["Venner","Øl"]],["Rockerunden","Konsertsteder og rockebarer rundt havna.",["sv-backstage","sv-cementen","sv-checkpoint"],["Musikk","Øl"]],["Irsk kveld","Fire kløver holder, vi tar tre puber.",["sv-irishman","sv-brianborusv","sv-oconnorssv"],["Øl","Venner"]],["Høyt over byen","Utsikt først, dans etterpå.",["sv-espier","sv-svcamping","sv-tomlello"],["Date","Vin"]],["Spill og moro","Minigolf, bowling og mjød.",["sv-luckybowl","sv-svcamping","sv-valhalla"],["Venner"]],["Pianobarene","Ønsk deg en låt tre ganger.",["sv-garman","sv-crazypiano","sv-cosmos"],["Musikk","Venner"]],["Vinkveld i Pedersgata","Tre små steder på samme side av byen.",["sv-matros","sv-veranda","sv-moene"],["Vin","Date"]],["Storhaugrunden","Øst for sentrum, uten stress.",["sv-martinique","sv-palmen","sv-oest"],["Øl","Venner","Utenfor"]],["Kveld på Tou","Det gamle bryggeriet, med øl, vin og konsert.",["sv-oest","sv-resepsjonen","sv-tou"],["Musikk","Utenfor"]],["Studentkveld","Fra Folken og ned til havna.",["sv-folken","sv-gnu","sv-checkpoint"],["Venner","Øl"]],["Godt øl","500 sorter, eget brygg og en kjeller fra 1892.",["sv-cardinal","sv-lerviglocal","sv-paakornet"],["Øl"]],["Syng med","Karaoke først, pianobar etterpå.",["sv-showbar","sv-svcamping","sv-crazypiano"],["Venner","Musikk"]],["Gamle travere","Steder som har skjenket øl siden 80-tallet.",["sv-naloyet","sv-munken","sv-alexander"],["Øl"]],["Cocktails i Fargegaten","Rosa vegger og kalde glass.",["sv-nostresssv","sv-fribar","sv-cosmos"],["Date","Vin"]],["Plater og scene","Vinyl, livemusikk og et glass til.",["sv-blaaveis","sv-paafyll","sv-arkivet"],["Musikk","Øl"]],["Revy og et glass","Mat, show og en bar i nærheten.",["sv-stavangeren","sv-blygeharry","sv-piren"],["Date"]]],"PAGES":[["livemusikk","Livemusikk","Konserter, trubadurer og piano.","Musikk","",16],["fargegaten","Barer i Fargegaten","Øvre Holmegate og gatene rett ved.","","Fargegaten",0],["vagen","Barer rundt Vågen","Skagen, Skagenkaien og Strandkaien.","","Vågen og Skagen",2],["cocktails","Cocktailbarer","Noen elegante, noen lekne.","Cocktail","",15],["rock-og-metal","Rock","Konserter og rockebarer.","Rock","",3],["spill","Barer med spill","Minigolf, bowling, shuffleboard og bingo.","Spill","",6],["dans","Steder å danse","For deg som ikke skal hjem ennå.","Dans","",5],["vin","Vinbarer","Små steder med gode glass.","Vin","",8],["sport","Se sport på pub","Ring gjerne og spør om de viser kampen din.","Sport","",4],["utsikt","Barer med utsikt","Tak og topper over byen.","Utsikt","",5],["historiske-barer","Historiske barer","Steder med noen tiår på baken.","Historisk","",14],["uteservering","Sitte ute","Tak, kaier og bakgårder. De fleste er åpne ute bare om sommeren.","Ute","",0],["rolige-barer","Rolige barer","Her kan du høre hva de andre rundt bordet sier.","Rolig","",1],["storhaug","Barer på Storhaug","Nytorget, Pedersgata og Tou.","","Storhaug",9],["sentrum","Barer i sentrum","Rundt Breiavatnet, Sølvberget og Fiskepiren.","","Sentrum",17]],"FRONT":["livemusikk","fargegaten","vagen","cocktails","spill","vin","rock-og-metal","storhaug"],"HURTIG":["livemusikk","cocktails","rock-og-metal","spill","vin","sport"],"FLIS":{"kveld":"sv-cementen","quiz":"sv-paakornet","billig":"sv-bokerborst","venner":"sv-hanekam","barer":"sv-cardinal","forslag":"sv-blaaveis","live":"sv-folken","plan":"sv-valhalla","runder":"sv-irishman","eldst":"sv-alexander"},"SMAK":[["En rolig kveld","Vin, god prat og lav musikk","sv-norvald",["Rolig","Vin"]],["Full fest","Dansegulv og nattklubb","sv-tomlello",["Dans","Nattklubb","Livlig"]],["Musikk på scenen","Konserter, jazz og rock","sv-cementen",["Musikk","Jazz","Rock"]],["Noe å gjøre","Spill, sport og karaoke","sv-svcamping",["Spill","Sport","Karaoke"]],["Litt penere","Cocktails og utsikt","sv-espier",["Fint","Cocktail","Utsikt"]],["Brunt og ekte","Gamle steder med øl i glasset","sv-cardinal",["Historisk","Øl","Retro"]]],"OM":["sv-cardinal","sv-cementen","sv-hanekam"],"TUR":"Vi gikk gjennom Fargegaten sammen","HJEM":{"t":[60,0,-110],"o":[-1100,1150,1350]},"PINS":[["Valbergtårnet",5.73129,58.97194,34],["Oljemuseet",5.73476,58.9736,30],["Konserthuset",5.72279,58.97544,40],["Bybrua",5.74722,58.97477,90],["Breiavatnet",5.73305,58.96804,24],["Stadion",5.71157,58.96502,30],["Domkirken",5.7335,58.9695,44],["Fargegaten",5.7315,58.9729,22],["Gamle Stavanger",5.7265,58.9716,24],["Tou",5.7535,58.9675,30],["Sølvberget",5.7345,58.9714,28]],"TEKST":[["#h1","Hvilke barer i Stavanger har du vært på?",""],["#kart","3D-kart over Stavanger","aria-label"],["#load","Bygger Stavanger i 3D",""],["#qin","Faste quizkvelder i Stavanger. Velg en dag og se hvem som har quiz. De fleste kommer fra lista til Norges Quizforbund, sist oppdatert 22. september 2026.",""],["#bin1","Steder i Stavanger med lave priser. Prisene er meldt inn av folk på Barpris og kan ha økt, så sjekk med stedet før du bestiller.",""],["#bin2","Kilde: <a href=\"https://www.barpris.no/stavanger\" target=\"_blank\" rel=\"noopener\">Barpris</a>, hentet 26. desember 2026. Mange av stedene er også barer på kartet.",""],["#ter","Noen bygningshøyder er anslått. Terrenget er ekte og kommer fra åpne høydedata (Mapzen terrain tiles, med data fra blant andre Kartverket og NASA).",""]],"C":["Hele Stavanger","Vågen og Skagen","Fargegaten","Sentrum","Løkkeveien og Eiganes","Storhaug"]};
 window.BARS=[
 ["sv-cardinal","Cardinal","Vågen og Skagen","Skagen 21","Øl","Pub med over 500 ølsorter, åpnet 16. mai 1986. Quiz på tirsdager.","Rolig Historisk",5.73144,58.9712],
@@ -64,7 +64,14 @@ window.BARS=[
 ["sv-bodenbingo","Boden Bar & Bingo","Storhaug","Hjelmelandsgata 30","Øl","Bar med bingo på Storhaug.","Spill Rolig",5.74286,58.96472],
 ["sv-oest","Øst Ølbar","Storhaug","Kvitsøygata 25","Øl","Ølbar på Tou, åpnet i 2015.","Rolig Ute",5.7583,58.96917],
 ["sv-tou","Tou Scene","Storhaug","Kvitsøygata 25","Øl","Kulturhus og konsertscene i det gamle bryggeriet Tou.","Musikk Livlig",5.75848,58.9692],
-["sv-resepsjonen","Resepsjonen","Storhaug","Kvitsøygata 25","Vin","Bar og kafé i inngangen til Tou.","Rolig",5.75812,58.96914]];
+["sv-resepsjonen","Resepsjonen","Storhaug","Kvitsøygata 25","Vin","Bar og kafé i inngangen til Tou.","Rolig",5.75812,58.96914],
+["sv-caya","CAYA Stavanger","Vågen og Skagen","Skagen 25","Nattklubb","Nattklubb på Skagen, åpnet i august 2026.","Dans Livlig",5.7312,58.97152],
+["sv-salon","Salon du Nord","Vågen og Skagen","Skansegata 1","Cocktail","Cocktailbar ytterst i Vågen.","Fint",5.73012,58.97301],
+["sv-gimi","GIMI","Løkkeveien og Eiganes","Niels Juels gate 50","Cocktail","Restaurant og cocktailbar i Ledaal-området. Du kan stikke innom baren uten bord.","Fint Livlig",5.72225,58.96761],
+["sv-pjolter","Pjolter & Punsj","Sentrum","Bakkegata 16","Cocktail","Cocktailbar i Bakkegata.","Fint Rolig",5.73314,58.97244],
+["sv-proudmary","Proud Mary Pub","Vågen og Skagen","Skagenkaien 6","Øl","Pub på Skagenkaien, åpen til to hver dag.","Musikk Sport Livlig",5.73146,58.97066],
+["sv-bevaremegvel","Bevaremegvel","Vågen og Skagen","Skagen 12","Vin","Restaurant og bar på Skagen.","Fint Rolig",5.7318,58.97095],
+["sv-spor5","Spor 5","Sentrum","Jernbaneveien 3","Musikk","Konsertsted med jazz ved togstasjonen.","Jazz Musikk Rolig",5.73257,58.96689]];
 window.HISTORY={
 "sv-proudmarysv":["Puben Dickens åpnet 15. mai 1973 på Skagenkaien 6a. I dag heter den Proud Mary Pub.","Erling Jensens liste","https://www.erlingjensen.net/restauranter-og-kafeer-i-stavanger-1840-2024/"],
 "sv-alexander":["Alexander Pub åpnet på Hotel Atlantic 29. april 1984.","Erling Jensens liste","https://www.erlingjensen.net/restauranter-og-kafeer-i-stavanger-1840-2024/"],
@@ -112,7 +119,10 @@ window.WEB={
 "sv-irishman":"https://www.theirishman.no/",
 "sv-brianborusv":"https://www.brianboru.no/",
 "sv-stavangeren":"https://www.stavangeren.no/",
-"sv-lerviglocal":"https://lerviglocal.no/"};
+"sv-lerviglocal":"https://lerviglocal.no/",
+"sv-caya":"https://cayanightclub.no/en/stavanger",
+"sv-proudmary":"https://proudmarypub.no/en/stavanger",
+"sv-bevaremegvel":"http://www.restaurantbevaremegvel.no/"};
 window.PHOTOS={
 };
 window.YEAR={
@@ -144,15 +154,20 @@ window.YEAR={
 "sv-blaaveis":2021,
 "sv-valhalla":2024,
 "sv-lerviglocal":2020,
-"sv-hanekam":2015};
+"sv-hanekam":2015,
+"sv-caya":2026,
+"sv-gimi":2026};
 window.AGE={
 "sv-cementen":[20,"20 års aldersgrense.","cementen.no","https://www.cementen.no/"],
 "sv-checkpoint":[20,"20 års aldersgrense.","checkpoint.no","https://www.checkpoint.no/"],
 "sv-tomlello":[20,"20 års aldersgrense.","tomandlello.no","https://www.tomandlello.no/"],
-"sv-martinique":[20,"20 års aldersgrense.","martinique.no","https://www.martinique.no/"]};
+"sv-martinique":[20,"20 års aldersgrense.","martinique.no","https://www.martinique.no/"],
+"sv-caya":[20,"20-årsgrense.","CAYA","https://cayanightclub.no/en/stavanger"]};
 window.WARN={
 "sv-tomlello":"Tidene gjelder vinteren. Om sommeren er takterrassen åpen oftere.",
-"sv-stavangeren":"Åpent når det er forestilling."};
+"sv-stavangeren":"Åpent når det er forestilling.",
+"sv-spor5":"Åpent når det er arrangement. Sjekk programmet.",
+"sv-resepsjonen":"En lokal oversikt sier at stedet ble lagt ned i 2024. Vi har ikke fått det bekreftet, så sjekk før du drar."};
 window.HOURS={
 "sv-cementen":[[[1200,180],[1200,180],[1200,180],[1200,180],[1200,180],[1200,180],[1200,180]],"https://www.cementen.no/",""],
 "sv-checkpoint":[["-","-",[1320,210],[1320,210],[1320,210],[1320,210],"-"],"https://www.checkpoint.no/",""],
@@ -161,7 +176,10 @@ window.HOURS={
 "sv-valhalla":[[[720,0],[720,0],[720,0],[720,0],[720,120],[720,120],[720,1320]],"https://www.valhallabar.no/",""],
 "sv-blaaveis":[[[900,0],[900,0],[900,0],[900,0],[900,90],[720,90],"-"],"https://www.blaaveisstavanger.no/",""],
 "sv-folken":[[[1080,0],[1080,0],[1080,0],[1080,0],[1080,120],[1080,120],"-"],"https://www.folken.no/",""],
-"sv-martinique":[[[720,120],[720,120],[720,120],[720,120],[720,120],[720,120],[720,120]],"https://www.martinique.no/",""]};
+"sv-martinique":[[[720,120],[720,120],[720,120],[720,120],[720,120],[720,120],[720,120]],"https://www.martinique.no/",""],
+"sv-caya":[["-","-","-","-",[1320,180],[1320,180],"-"],"https://cayanightclub.no/en/stavanger",""],
+"sv-pjolter":[["-",[1020,30],[1020,30],[1020,30],[1020,120],[780,120],[1080,30]],"https://www.falstaff.com/nordics/news/the-falstaff-barguide-2027-the-best-cocktail-bars-in-norway",""],
+"sv-proudmary":[[[900,120],[900,120],[900,120],[840,120],[720,120],[660,120],[780,120]],"https://proudmarypub.no/en/stavanger",""]};
 window.SEEN={
 "sv-cardinal":"https://www.cardinal.no/",
 "sv-cementen":"https://www.cementen.no/",
@@ -212,7 +230,14 @@ window.SEEN={
 "sv-matros":"https://www.erlingjensen.net/restauranter-og-kafeer-i-stavanger-1840-2024/",
 "sv-veranda":"https://www.erlingjensen.net/restauranter-og-kafeer-i-stavanger-1840-2024/",
 "sv-oest":"https://www.erlingjensen.net/restauranter-og-kafeer-i-stavanger-1840-2024/",
-"sv-tou":"https://www.erlingjensen.net/restauranter-og-kafeer-i-stavanger-1840-2024/"};
+"sv-tou":"https://www.erlingjensen.net/restauranter-og-kafeer-i-stavanger-1840-2024/",
+"sv-caya":"https://cayanightclub.no/en/stavanger",
+"sv-salon":"https://www.fjordnorway.com/en/food-and-drink/salon-du-nord",
+"sv-gimi":"https://www.falstaff.com/nordics/news/the-falstaff-barguide-2027-the-best-cocktail-bars-in-norway",
+"sv-pjolter":"https://www.falstaff.com/nordics/news/the-falstaff-barguide-2027-the-best-cocktail-bars-in-norway",
+"sv-proudmary":"https://proudmarypub.no/en/stavanger",
+"sv-bevaremegvel":"http://www.restaurantbevaremegvel.no/",
+"sv-spor5":"https://www.erlingjensen.net/restauranter-og-kafeer-i-stavanger-1840-2024/"};
 window.LISTED={
 };
 window.SHUT={
@@ -286,7 +311,14 @@ window.STEMNING={
 "sv-bodenbingo":"~Bingo med øl. Mer spennende enn du tror.",
 "sv-oest":"~Murstein, godt øl og kunstnere fra atelieret ved siden av.",
 "sv-tou":"~Industribygg med konserter, klubb og kunst.",
-"sv-resepsjonen":"~Et rolig glass før det skjer noe i salen."};
+"sv-resepsjonen":"~Et rolig glass før det skjer noe i salen.",
+"sv-caya":"~Pynt deg litt og vær klar for kø på lørdager.",
+"sv-salon":"~Dempet lys og drinker noen har tenkt på.",
+"sv-gimi":"~Åpent kjøkken med grill, og en bar som får like mye kjærlighet.",
+"sv-pjolter":"~Si hva du liker, og la dem finne på noe.",
+"sv-proudmary":"~Høyt under taket og allsang hvis kvelden vil det.",
+"sv-bevaremegvel":"~Pent dekket og god tid.",
+"sv-spor5":"~Folk som er der for musikken, og som hysjer pent."};
 window.EVENTS=[
 ["2027-01-12","20:00","sv-folken","FolkenQuiz","https://www.folken.no/shows/17555-folkenquiz-hver-tirsdag"],
 ["2027-01-16","20:00","sv-folken","Vok Ens & John Derek Bishop","https://www.folken.no/shows/17624-vok-ens--john-derek-bishop"],
@@ -340,3 +372,4 @@ window.QUIZ=[
 {"d":2,"t":"20.00","s":"Allmennquiz","k":"allmenn","u":"https://www.blaaveisstavanger.no/","id":"sv-blaaveis"},
 {"d":3,"t":"20.00","s":"Allmennquiz","k":"allmenn","u":"https://www.norgesquizforbund.no/arrangementer/finn-din-pubquiz/","id":"sv-gnu"},
 {"d":3,"t":"22.00","s":"Allmennquiz","k":"allmenn","u":"https://www.norgesquizforbund.no/arrangementer/finn-din-pubquiz/","id":"sv-arkivet"}];
+window.NY27=1;
