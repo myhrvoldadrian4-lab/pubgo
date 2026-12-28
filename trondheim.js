@@ -3,7 +3,6 @@ window.BY={"sel":"tr-dengodenabo","TOUR":[["Bakklandet på en kveld","Tre steder
 window.BARS=[
 ["tr-goodomens","Good Omens","Fjordgata og Nordre","Fjordgata 60","Øl","Rock- og metalbar i Fjordgata, med konserter i lokalet.","Rock Musikk",10.39642,63.43473],
 ["tr-larssen","Café Larssen","Fjordgata og Nordre","Fjordgata 60","Øl","Bar og liten scene med røtter tilbake til 1941. Trubadurer, band og fotball på skjerm.","Musikk Historisk Sport",10.3966,63.43476],
-["tr-studio26","Tempo","Fjordgata og Nordre","Nordre gate 26","Nattklubb","Nattklubb med tre etasjer i Nordre gate. Het Studio 26 før.","Dans Livlig",10.3969,63.43403],
 ["tr-downtown","Downtown","Fjordgata og Nordre","Nordre gate 28","Nattklubb","Stor nattklubb i Nordre gate, med happy hour på øl.","Dans Livlig",10.39688,63.43431],
 ["tr-raus","Raus Bar","Fjordgata og Nordre","Nordre gate 21","Cocktail","Cocktailbar midt i Nordre gate.","Livlig",10.39744,63.434],
 ["tr-mint","The Mint","Fjordgata og Nordre","Nordre gate 23","Nattklubb","Nattklubb i Nordre gate, på samme adresse som Jungel.","Dans Livlig",10.39744,63.43432],
@@ -87,6 +86,7 @@ window.BARS=[
 ["tr-mellom","Mellom Social Space","Øya og Gløshaugen","Professor Brochs gate 8B","Øl","Bar og møteplass på Teknobyen ved Gløshaugen.","Rolig",10.39652,63.41521],
 ["tr-lerkendalsky","Lerkendal Sky Bar","Øya og Gløshaugen","Odd Iversens veg 2","Cocktail","Bar øverst på hotellet ved Lerkendal stadion.","Utsikt Fint",10.40276,63.41219],
 ["tr-samfundet","Studentersamfundet","Øya og Gløshaugen","Elgeseter gate 1","Øl","Det runde, røde huset til studentene, med konsertsaler og en rekke barer. Drevet av frivillige.","Musikk Livlig Historisk",10.39505,63.42253],
+["tr-studio26","Tempo","Fjordgata og Nordre","Nordre gate 26","Nattklubb","Nattklubb med tre etasjer i Nordre gate. Het Studio 26 før.","Dans Livlig",10.3969,63.43403],
 ["tr-pobel","Pøbel","Fjordgata og Nordre","Nordre gate 24","Cocktail","Cocktailbar i Nordre gate.","Livlig",10.39712,63.43375],
 ["tr-noga","NoGa","Fjordgata og Nordre","Nordre gate 11","Cocktail","Bar og mat i Nordre gate, åpen fra lunsj.","Livlig",10.39777,63.43249],
 ["tr-dahls","E.C. Dahls Pub & Kjøkken","Lademoen og Nyhavna","Strandveien 71","Øl","Pub og kjøkken på bryggeriet til E.C. Dahls.","Livlig Historisk",10.42701,63.4418],
@@ -94,7 +94,16 @@ window.BARS=[
 ["tr-vanguard","The Vanguard","Midtbyen","Søndre gate 12","Vin","Vinbar i Søndre gate.","Fint Rolig",10.39995,63.43202],
 ["tr-vinbritannia","Vinbaren Britannia","Midtbyen","Dronningens gate 5","Vin","Vinbaren på Britannia Hotel.","Fint Rolig",10.39904,63.43186],
 ["tr-hector","Héctor","Solsiden","TMV-kaia 25","Cocktail","Meksikansk mat, drinker og dans på Solsiden.","Dans Livlig",10.41098,63.43495],
-["tr-skuret","Kafé Skuret","Fjordgata og Nordre","Fosenkaia 10","Musikk","Kafé og bar på Fosenkaia, med musikk.","Ute Livlig",10.39443,63.43552]];
+["tr-skuret","Kafé Skuret","Fjordgata og Nordre","Fosenkaia 10","Musikk","Kafé og bar på Fosenkaia, med musikk.","Ute Livlig",10.39443,63.43552],
+["tr-sellanraa","Sellanraa Bok & Bar","Midtbyen","Prinsens gate 32","Vin","Mat-, kaffe- og bokbar, åpnet høsten 2016.","Rolig",10.3916,63.43171],
+["tr-phoenix","Phoenix Gastropub","Midtbyen","Munkegata 26","Øl","Gastropub ved Torvet.","Livlig",10.39422,63.43069],
+["tr-stammen","Stammen Café & Bar","Midtbyen","Kongens gate 55","Øl","Kafé og bar med quiz, improteater og åpen scene for komikere.","Rolig Spill",10.38568,63.4302],
+["tr-jungel","Jungel","Fjordgata og Nordre","Nordre gate 23","Nattklubb","Nattklubb med jungeltema i Nordre gate.","Dans Livlig",10.3976,63.43432],
+["tr-kontoret","Kontoret Bar","Fjordgata og Nordre","Gjelvangveita 2","Øl","Sportsbar i Gjelvangveita, med quiz på tirsdager vinteren 2026.","Sport Livlig",10.39887,63.43365],
+["tr-broen","Broen Bar","Fjordgata og Nordre","Havnegata 1","Cocktail","Hotellbar på Scandic Nidelven, ved elva.","Rolig Utsikt",10.40636,63.43559],
+["tr-sostrene","Søstrene Karlsen","Solsiden","TMV-kaia 25","Vin","Restaurant og bar på kaia på Solsiden.","Livlig",10.41136,63.43513],
+["tr-nyhavnabistro","Nyhavna BistroBar","Lademoen og Nyhavna","Ladebekken 24A","Vin","Bistro og bar på Nyhavna.","Rolig Fint",10.43202,63.44387],
+["tr-lillebypub","Lilleby Pub","Lademoen og Nyhavna","Ladeveien 9","Øl","Nabolagspub og restaurant på Lilleby.","Rolig",10.43644,63.44221]];
 window.HISTORY={
 "tr-larssen":["Navnet går tilbake til 1941. I mange år lå kafeen i Thomas Angells gate, før den flyttet til Fjordgata.","VinPuls","https://www.vinpuls.no/blogg/dette-er-de-beste-pubene-og-barene-i-trondheim"],
 "tr-kieglekroa":["Kieglekroa regnes som Trondheims eldste pub. Den oppgir selv 1962, mens VinPuls skriver at Per Borten åpnet den i 1963. Kjeglebanen fra den gang er byttet ut med sjoelbak, et nederlandsk bordspill.","Kieglekroa","https://www.kieglekroa.no/","VinPuls","https://www.vinpuls.no/blogg/dette-er-de-beste-pubene-og-barene-i-trondheim"],
@@ -147,7 +156,15 @@ window.WEB={
 "tr-dahls":"http://www.ecdahls.no/",
 "tr-oexsol":"http://oxtap.no/",
 "tr-studio26":"https://clubtempo.no/",
-"tr-lokal":"http://austmann.no/"};
+"tr-lokal":"http://austmann.no/",
+"tr-phoenix":"https://phoenix-trondheim.no/en/book-a-table/",
+"tr-stammen":"https://www.gronnguidetrondheim.no/gronnguide/spisesteder",
+"tr-jungel":"https://www.jungelklubben.no/kontakt",
+"tr-kontoret":"https://happeningnext.com/event/quiz-p%C3%A5-kontoret-bar-eid3a0dfpmwrv",
+"tr-broen":"https://www.scandichotels.com/en/hotels/scandic-nidelven",
+"tr-sostrene":"https://www.sostrenekarlsen.no/",
+"tr-nyhavnabistro":"https://www.nyhavnabistrobar.no/",
+"tr-lillebypub":"https://smilefjessjekk.no/sted/trondheim/lilleby-pub-restaurant/"};
 window.PHOTOS={
 };
 window.YEAR={
@@ -174,7 +191,8 @@ window.AGE={
 "tr-trmikro":[20,"20 år etter kl. 22.","tmb.no","https://www.tmb.no/"],
 "tr-byscenen":[18,"De fleste konsertene har 18 års grense.","byscenen.no","https://www.byscenen.no/praktisk-info"],
 "tr-kieglekroa":[20,"20 års aldersgrense.","kieglekroa.no","https://www.kieglekroa.no/"],
-"tr-studio26":[20,"20-årsgrense.","Tempo","https://clubtempo.no/"]};
+"tr-studio26":[20,"20-årsgrense.","Tempo","https://clubtempo.no/"],
+"tr-jungel":[20,"20-årsgrense.","Adressa","https://trdby.adressa.no/uteliv/i/BWQWGe/trondheims-nyeste-utested-har-aapnet-doerene-veldig-spent"]};
 window.WARN={
 "tr-strossa":"Studentersamfundet holder stengt om sommeren og rundt jul.",
 "tr-daglighallen":"Studentersamfundet holder stengt om sommeren og rundt jul.",
@@ -185,7 +203,13 @@ window.WARN={
 "tr-samfundet":"Studentersamfundet holder stengt om sommeren og rundt jul.",
 "tr-goodomens":"Under 20 år trenger verge på konsertene.",
 "tr-lilleskansen":"Mest kafé, så sjekk åpningstidene før en kveldstur.",
-"tr-almamater":"Ligger i kjøpesenteret Byhaven og følger butikktidene der."};
+"tr-almamater":"Ligger i kjøpesenteret Byhaven og følger butikktidene der.",
+"tr-stammen":"Kildene er uenige om åpningstidene. Sjekk med baren før du drar.",
+"tr-jungel":"Kildene er uenige om åpningstidene. Sjekk med baren før du drar.",
+"tr-kontoret":"Kildene er uenige om åpningstidene. Sjekk med baren før du drar.",
+"tr-lillebypub":"Kildene er uenige om åpningstidene. Sjekk med baren før du drar.",
+"tr-nyhavnabistro":"Julestengt til 6. januar.",
+"tr-mint":"The Mint stengte i 2023. Nattklubben Jungel åpnet i de samme lokalene."};
 window.HOURS={
 "tr-lillelondon":[[[960,120],[960,120],[960,120],[960,120],[720,180],[720,180],[960,120]],"https://lillelondon.no/",""],
 "tr-frulundgreen":[["-",[1200,150],[1200,150],[1200,150],[1200,210],[1200,210],"-"],"https://frulundgreen.no/",""],
@@ -203,6 +227,11 @@ window.HOURS={
 "tr-lyche":[[[960,1380],[960,1380],[960,60],[960,1380],[960,120],[960,120],[960,1260]],"https://www.samfundet.no/informasjon/aapningstider",""],
 "tr-pobel":[["-","-",[1200,60],[1200,60],[1140,120],[1140,120],"-"],"https://www.poebel.no/",""],
 "tr-noga":[[[660,1380],[660,1380],[660,1380],[660,1380],[660,150],[660,150],"-"],"https://www.nogabytag.no/",""],
+"tr-sellanraa":[["-",[660,1200],[660,1200],[660,1200],[660,1200],[660,1080],"-"],"https://www.visittrondheim.no/sellanraa-bok-bar-no",""],
+"tr-phoenix":[[[660,1380],[660,1380],[660,1380],[660,1380],[660,120],[660,120],"-"],"https://phoenix-trondheim.no/en/book-a-table/",""],
+"tr-broen":[[[1020,1440],[1020,1440],[1020,1440],[1020,1440],[1020,60],[1020,60],[1020,1380]],"https://www.scandichotels.com/en/hotels/scandic-nidelven",""],
+"tr-sostrene":[[[660,1440],[660,1440],[660,1440],[660,60],[660,1440],[720,1440],[840,1440]],"https://www.sostrenekarlsen.no/",""],
+"tr-nyhavnabistro":[["-",[960,1350],[960,1350],[960,1350],[960,1350],[960,1350],"-"],"https://www.nyhavnabistrobar.no/",""],
 "tr-studio26":[["-","-","-","-",[1320,210],[1320,210],"-"],"https://clubtempo.no/",""]};
 window.SEEN={
 "tr-goodomens":"https://www.goodomens.no/",
@@ -280,11 +309,20 @@ window.SEEN={
 "tr-vinbritannia":"https://visittrondheim.no/en/bars-nightlife/wine-bars/",
 "tr-hector":"https://visittrondheim.no/en/bars-nightlife/music-dancing/",
 "tr-skuret":"https://visittrondheim.no/en/bars-nightlife/music-dancing/",
-"tr-lokal":"http://austmann.no/"};
+"tr-lokal":"http://austmann.no/",
+"tr-sellanraa":"https://www.visittrondheim.no/sellanraa-bok-bar-no",
+"tr-phoenix":"https://phoenix-trondheim.no/en/book-a-table/",
+"tr-stammen":"https://www.gronnguidetrondheim.no/gronnguide/spisesteder",
+"tr-jungel":"https://www.jungelklubben.no/kontakt",
+"tr-kontoret":"https://happeningnext.com/event/quiz-p%C3%A5-kontoret-bar-eid3a0dfpmwrv",
+"tr-broen":"https://www.scandichotels.com/en/hotels/scandic-nidelven",
+"tr-sostrene":"https://www.sostrenekarlsen.no/",
+"tr-nyhavnabistro":"https://www.nyhavnabistrobar.no/",
+"tr-lillebypub":"https://smilefjessjekk.no/sted/trondheim/lilleby-pub-restaurant/"};
 window.LISTED={
 };
 window.SHUT={
-};
+"tr-mint":"The Mint stengte i 2023. Nattklubben Jungel åpnet i de samme lokalene."};
 window.FAST={
 "tr-lillelondon":["Live fre–lør",[[[4,5],"23.00","Trubadur"]],"https://lillelondon.no/live-musikk/"],
 "tr-krambua":["Live lør og man",[[[5],"","Ettermiddagsblues"],[[0],"","Jam for musikere"]],"https://visittrondheim.no/restauranter/middag/krambua/"],
@@ -394,7 +432,16 @@ window.STEMNING={
 "tr-vanguard":"~Rolig tempo og noen som gjerne finner et glass til deg.",
 "tr-vinbritannia":"~Hvit duk-følelse uten at du trenger å bestille middag.",
 "tr-hector":"~Taco først, dans etterpå. Ikke omvendt.",
-"tr-skuret":"~Kaikant, lave skuldre og musikk når det passer."};
+"tr-skuret":"~Kaikant, lave skuldre og musikk når det passer.",
+"tr-sellanraa":"~Et glass, en bok og ingen som maser.",
+"tr-phoenix":"~Pub med skikkelig mat, midt i byen.",
+"tr-stammen":"~Et sted der publikum fort blir en del av showet.",
+"tr-jungel":"~Vilt og grønt, og best etter at klokka har passert elleve.",
+"tr-kontoret":"~Endelig kan du si at du sitter lenge på kontoret.",
+"tr-broen":"~Elva utenfor og god plass til å prate.",
+"tr-sostrene":"~Et glass på kaia når sola først er framme.",
+"tr-nyhavnabistro":"~Rolig og litt gjemt, for deg som liker god mat til vinen.",
+"tr-lillebypub":"~Et nabolagssted, langt fra køene i sentrum."};
 window.EVENTS=[
 ["2026-12-26","18:00","tr-havet","Quizkvernas romjulsquiz","https://trdevents.no/"],
 ["2026-12-26","21:00","tr-samfundet","2. juledag på Samfundet","https://www.samfundet.no/arrangement/5825-2-juledag-pa-samfundet-en-tradisjon-for-generasjoner"],
@@ -469,4 +516,4 @@ window.QUIZ=[
 {"d":4,"t":"19.00","s":"Allmennquiz","k":"allmenn","u":"https://www.norgesquizforbund.no/arrangementer/finn-din-pubquiz/","id":"tr-ladejarlen"}];
 window.NY27=1;
 // Ekstra bilder per bar
-window.ROM={"tr-goodomens":"drink,livlig","tr-larssen":"gammel,scene,drink","tr-studio26":"fest,drink","tr-downtown":"fest,drink","tr-raus":"livlig,drink","tr-mint":"fest,drink","tr-kombo":"drink,livlig","tr-spontan":"drink,rolig","tr-hamo":"fest,drink","tr-rockcity":"drink,livlig","tr-lillelondon":"drink,livlig","tr-bobbys":"gammel,drink","tr-diskoteket":"fest,drink","tr-hammerhead":"livlig,drink","tr-macbeth":"drink,livlig","tr-threelions":"drink,livlig","tr-cafe3b":"gammel,scene,livlig","tr-carpediem":"drink,rolig","tr-kneip":"gammel,rolig","tr-frulundgreen":"scene,spill,drink","tr-bakgaarden":"drink,rolig","tr-hjorten":"drink,livlig","tr-moskus":"drink,rolig","tr-trondheimcamping":"spill,livlig","tr-barcircus":"drink,livlig","tr-graabar":"drink,rolig","tr-singsing":"scene,drink","tr-habitat":"scene,rolig","tr-almamater":"drink,rolig","tr-workwork":"gammel,drink","tr-jotunheimen":"spill,drink","tr-oex":"gammel,rolig","tr-trmikro":"gammel,drink","tr-tyven":"fest,drink","tr-lokal":"livlig,drink","tr-britanniabar":"drink,rolig","tr-vinbarenbrit":"drink,rolig","tr-villanord":"drink,livlig","tr-underground":"fest,drink","tr-no13":"drink,rolig","tr-grafen":"gammel,ute,drink","tr-boxer":"spill,drink","tr-almas":"ute,livlig","tr-byscenen":"scene,drink","tr-kieglekroa":"gammel,drink","tr-dublin":"drink,livlig","tr-centrum":"spill,drink","tr-sukkerhuset":"spill,drink","tr-rays":"drink,livlig","tr-krambua":"drink,livlig","tr-daniel":"gammel,drink","tr-metro":"fest,drink","tr-antikvariatet":"utsikt,drink","tr-nb6":"drink,rolig","tr-bakklandetol":"ny,drink","tr-blomstervin":"rolig,drink","tr-dengodenabo":"gammel,ute,drink","tr-skydsstation":"gammel,rolig","tr-toppen":"drink,rolig","tr-lokka":"gammel,ute,livlig","tr-dokkhuset":"drink,livlig","tr-passiar":"drink,rolig","tr-blaest":"scene,drink","tr-heidis":"fest,drink","tr-barmuda":"fest,drink","tr-andfriends":"ute,drink","tr-brooklyn":"fest,drink","tr-una":"ute,drink","tr-kingtr":"drink,livlig","tr-ramp":"scene,drink","tr-mellomveien":"drink,rolig","tr-ladejarlen":"drink,rolig","tr-token":"drink,rolig","tr-doraone":"gammel,drink","tr-havet":"scene,ute,drink","tr-ilabrann":"drink,rolig","tr-lilleskansen":"ute,drink","tr-strossa":"fest,drink","tr-daglighallen":"drink,livlig","tr-selskapssiden":"rolig,drink","tr-edgar":"spill,rolig","tr-bodegaen":"fest,drink","tr-lyche":"rolig,drink","tr-mellom":"drink,rolig","tr-lerkendalsky":"drink,livlig","tr-samfundet":"gammel,scene,drink","tr-pobel":"drink,livlig","tr-noga":"drink,livlig","tr-dahls":"gammel,drink","tr-oexsol":"ny,drink","tr-vanguard":"rolig,drink","tr-vinbritannia":"drink,rolig","tr-hector":"fest,livlig","tr-skuret":"ute,drink"};
+window.ROM={"tr-goodomens":"drink,livlig","tr-larssen":"gammel,scene,drink","tr-downtown":"fest,drink","tr-raus":"livlig,drink","tr-kombo":"drink,livlig","tr-spontan":"drink,rolig","tr-hamo":"fest,drink","tr-rockcity":"drink,livlig","tr-lillelondon":"drink,livlig","tr-bobbys":"gammel,drink","tr-diskoteket":"fest,drink","tr-hammerhead":"livlig,drink","tr-macbeth":"drink,livlig","tr-threelions":"drink,livlig","tr-cafe3b":"gammel,scene,livlig","tr-carpediem":"drink,rolig","tr-kneip":"gammel,rolig","tr-frulundgreen":"scene,spill,drink","tr-bakgaarden":"drink,rolig","tr-hjorten":"drink,livlig","tr-moskus":"drink,rolig","tr-trondheimcamping":"spill,livlig","tr-barcircus":"drink,livlig","tr-graabar":"drink,rolig","tr-singsing":"scene,drink","tr-habitat":"scene,rolig","tr-almamater":"drink,rolig","tr-workwork":"gammel,drink","tr-jotunheimen":"spill,drink","tr-oex":"gammel,rolig","tr-trmikro":"gammel,drink","tr-tyven":"fest,drink","tr-lokal":"livlig,drink","tr-britanniabar":"drink,rolig","tr-vinbarenbrit":"drink,rolig","tr-villanord":"drink,livlig","tr-underground":"fest,drink","tr-no13":"drink,rolig","tr-grafen":"gammel,ute,drink","tr-boxer":"spill,drink","tr-almas":"ute,livlig","tr-byscenen":"scene,drink","tr-kieglekroa":"gammel,drink","tr-dublin":"drink,livlig","tr-centrum":"spill,drink","tr-sukkerhuset":"spill,drink","tr-rays":"drink,livlig","tr-krambua":"drink,livlig","tr-daniel":"gammel,drink","tr-metro":"fest,drink","tr-antikvariatet":"utsikt,drink","tr-nb6":"drink,rolig","tr-bakklandetol":"ny,drink","tr-blomstervin":"rolig,drink","tr-dengodenabo":"gammel,ute,drink","tr-skydsstation":"gammel,rolig","tr-toppen":"drink,rolig","tr-lokka":"gammel,ute,livlig","tr-dokkhuset":"drink,livlig","tr-passiar":"drink,rolig","tr-blaest":"scene,drink","tr-heidis":"fest,drink","tr-barmuda":"fest,drink","tr-andfriends":"ute,drink","tr-brooklyn":"fest,drink","tr-una":"ute,drink","tr-kingtr":"drink,livlig","tr-ramp":"scene,drink","tr-mellomveien":"drink,rolig","tr-ladejarlen":"drink,rolig","tr-token":"drink,rolig","tr-doraone":"gammel,drink","tr-havet":"scene,ute,drink","tr-ilabrann":"drink,rolig","tr-lilleskansen":"ute,drink","tr-strossa":"fest,drink","tr-daglighallen":"drink,livlig","tr-selskapssiden":"rolig,drink","tr-edgar":"spill,rolig","tr-bodegaen":"fest,drink","tr-lyche":"rolig,drink","tr-mellom":"drink,rolig","tr-lerkendalsky":"drink,livlig","tr-samfundet":"gammel,scene,drink","tr-studio26":"fest,drink","tr-pobel":"drink,livlig","tr-noga":"drink,livlig","tr-dahls":"gammel,drink","tr-oexsol":"ny,drink","tr-vanguard":"rolig,drink","tr-vinbritannia":"drink,rolig","tr-hector":"fest,livlig","tr-skuret":"ute,drink","tr-sellanraa":"drink,rolig","tr-phoenix":"livlig,drink","tr-stammen":"drink,rolig","tr-jungel":"fest,drink","tr-kontoret":"livlig,drink","tr-broen":"drink,rolig","tr-sostrene":"drink,livlig","tr-nyhavnabistro":"drink,rolig","tr-lillebypub":"drink,rolig"};
